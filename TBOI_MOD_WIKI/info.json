@@ -1,0 +1,2020 @@
+{
+  "Items": [
+    {
+        "name": "Communism.",
+        "description": "Equality = Power?",
+        "unlock": "Defeat the miniboss 'Corruption' for the first time.",
+        "quality": "3",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Treasure_Room, Shop, Curse_Room, Devil_Beggar_pool, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Grants +2.5 damage up, -0.5 tears down and -0.1 shot speed down. Makes the player to shoot sickles (or hammers) intead of tears, that have a 10% chance to drop a random coin when killing an enemy. Make all items and pick-ups that are on sale on any scenario to cost randomized equal amounts between 5-30 pennies. Every floor the shop prices gets randomized again. Gains a 1.7X damage multiplier if the player have the same amout of coins, bombs and keys. This item will cost a random price between 5-30 pennies.",
+        "id": "5.2010.1"
+    },
+    {
+        "name": "Positive Mindset.",
+        "description": "In the worst situations, think positively.",
+        "unlock": "Defeat the boss 'Delirium' while playing as 'Lucas'.",
+        "quality": "2",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Angel_Room, Rotten_Beggar_pool, Greed_Mode_Allowed.",
+        "type_item": "Active_Item_8_Charges.",
+        "effect": "Grants 1 of 12 effects based on your tears stat (the less tears, the better the effects): 1) Make all enemies on the room to have the 'happiness' effect. 2) Kill all enemies on the room while fully healing the player. 3) Grant the '20/20' item effect for the current room. 4) Spawn an item from a random item pool (even items that you didn't unlock). 5) Grants one positive horse pill effect. 6) Grants a small all stats up (+0.1 damage up, +0.07 tears up, +0.1 range up, +0.1 speed up, +0.05 shot speed up and +0.5 luck up). 7) Grants a small all stats down (-0.05 damage down, -0.03 tears down, +0.05 range down, -0.05 speed down, -0.03 shot speed down and -0.25 luck down). 8) Grant one negative pill effect. 9) Heals all enemies on the room and damage the player on half a heart (will not lose deal chance on red heart hit). 10) Make all enemies on the room to have the 'sadness' effect. 11) Nothing with a 'thumbs down' animation. 12) Single use of the 'Wavy Cap' item.",
+        "id": "5.2010.2"
+    },
+    {
+        "name": "Lucas' Faith.",
+        "description": "Autistic faith on your hands, take good care of it.",
+        "unlock": "Defeat the boss 'Isaac' while playing as 'Lucas'.",
+        "quality": "4",
+        "transformation": "This item contribute to the 'Seraphin' transformation.",
+        "item_pools": "Angel_Room, Secret_Room, not Greed_Mode_Allowed.",
+        "type_item": "Active_Item_8_Charges.",
+        "effect": "Grants stats, items and effects, but has a stacking 10% chance to be permanently deleted upon each use. For every use, +10% chance of the item getting deleted, up to 100%. The possible effects are: 1) +0.5 permanent damage up. 2) +1.5 permanent luck up. 3) Drop 1 eternal heart on the ground (drops 1 dime as the Kepper/Tainted Keeper characters). 4) Drop 3 soul hearts on the ground (drops 3 pennies as the Kepper/Tainted Keeper characters). 5) Spawn an item from the current room item pool (after this effect, the item will get deleted).",
+        "id": "5.2010.3"
+    },
+    {
+        "name": "Autism Diagnosis Report.",
+        "description": "Hyperfocus... with a cost.",
+        "unlock": "Defeat the boss '???' while playing as 'Lucas'.",
+        "quality": "2",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Treasure_Room, Shop, Secret_Room, Beggar_pool, Devil_Beggar_pool, Devil_Room, Angel_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Grants an 'hyperfocus' basd on the character that you are currently playing as. Getting hit 5 times in the same room causess an 'autistic meltdown' (all stat down: -0.5 damage, -0.3 tears, -0.3 speed, -1 range, - 0.5 shot speed and -1 luck) until an hyerfocus item is collected. This item will cost 30 pennies on shops and 2 heart containers on devil deals. Character hyperfocuses (for both normal, tainted and tarnished variants): 1) Isaac is hyperfocused in: Dice items/pick-ups. 2) Magdalene is hyperfocused in: Health items/pick-ups. 3) Cain is hyperfocused in: Luck-based items/pick-ups. 4) Judas is hyperfocused in: Damage multiplier items/pick-ups. 5) Blue Baby is hyperfocused in: Soul Heart items/pick-ups and/or fly-related items/pick-ups. 6) Eve is hyperfocused in: Dark items/pick-ups. 7) Sansom is hyperfocused in: self-damage items/pick-ups. 8) Azazel is hyperfocused in: Demon-related items/pick-ups 9) Lazarus is hyperfocused in: Revive-based items. 10) Lazarus Risen is hyperfocused in: Death based items. 11) Eden have a random hyperfocus per run. The hyperfocus are taken from a random normal character. 12) The Lost is hyperfocused in: defense-related items. 13) Lilith is hyperfocused in: familiar-based items/pick-ups, Battery-related items/pick-ups. 14) The Keeper is hyperfocused in: Money-related items/pick-ups. 15) Apollyon is hyperfocused in: any active item with exception of the items 'Void' and 'Abyss'. 16) The Forgotten is hyperfocused in: melee-related items. 17) The Soul is hyperfocused in: Soul heart-related items/pick-ups. 18) Bethany is hyperfocused in: Soul heart-related items/pick-ups, Health-related items/pick-ups and angel-related items/pick-ups, but have to collect 2 of any items to get out of the meltdown. 19) Jacob is hyperfocused in: Mom-related items. 20) Esau is hyperfocused in: Guppy-related items. 21) Lucas is hyperfocused in: anything from the 'Lucas' Extraordinary Mod!'. 22) Pandora is hyperfocused in: Corrupted items/pickups.",
+        "id": "5.2010.4"
+    },
+    {
+        "name": "Lucas' Glasses.",
+        "description": "See the world with a positive point of view!.",
+        "unlock": "Defeat the boss 'The Lamb' while playing as 'Lucas'.",
+        "quality": "4",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Treasure_Room, Secret_Room, Angel_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Grants a smaller 'Sacred Orb' effect, making all qulity 0 items to be rerroled into another item (with the exception of the items 'Tiny Planet' and 'Strange Attractor'), halves all stat down effect from other items and grants a 1.2X all stat multipliers.",
+        "id": "5.2010.5"
+    },
+    {
+        "name": "Happiness in a Jar.",
+        "description": "If you could be a little happier.",
+        "unlock": "Defeat the boss 'Ultra Greed' while playing as 'Lucas'.",
+        "quality": "3",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Treasure_Room, Shop, Beggar_pool, Key_Master_pool, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Grants a 2.5% chance to shoot happiness tears at 0 luck, capping at 10% at 10 luck. This item will cost 20 pennies on shops.",
+        "id": "5.2010.6"
+    },
+    {
+        "name": "The Conscientious Objector.",
+        "description": "Critical stats are fair and balanced.",
+        "unlock": "Defeat the boss 'Hush' while playing as 'Lucas'.",
+        "quality": "3",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Treasure_Room, Secret_Room, Ultra_Secret_Room, Greed_Mode_Allowed.",
+        "type_item": "Active_Item_Infinite_Uses.",
+        "effect": "Depending on the icon the item is showing, you receive specific an stat multiplier up, but receive an all stat multiplier down for all the other stats. Stats based on the icons: Null = no effect. Damage indicator = Grants a 2X damage multiplier, but tears, speed, range, shot speed and luck will recieve a 0.7X multiplier. Tears indicator = Grants a 2X tears multiplier (can pass the 5 tears cap), but damage, speed, range, shot speed and luck will recieve a 0.7X multiplier. Speed indicator = Grants a 2X speed multiplier (can pass the 2 speed cap), but damage, tears, range, shot speed and luck will recieve a 0.7X multiplier. Range indicator = Grants a 2X range multiplier, but damage, tears, speed, shot speed and luck will recieve a 0.8X multiplier. Shot speed = Grants a 2X shot speed multiplier, but damage, tears, speed, range and luck will recieve a 0.85X multiplier. Luck indicator = Grants a 2.5X luck multiplier, but damage, tears, speed, range and shot speed will recieve a 0.65X multiplier. Deal indicator = Grants a 1.5X deal chance multiplier, but damage, tears, speed, range, shot speed and luck will recieve a 0.5X multiplier. Planetarium indicator = Grants a 3X planetarium chance multiplier, but damage, tears, speed, range, shot speed, luck and deal chance will recieve a 0.5X multiplier for the whole floor if an new floor is acessed while the indicator is on. Will make the 'TF2 notification' sound on use and when appearing on any item pedestal. While held, you have a 1% chance of shooting a critical tear. Critical tears intantly kills anything that touches it. The chance of shooting an critical tear are not increased with luck.",
+        "id": "5.2010.7"
+    },
+    {
+        "name": "The Goldenfication Ray 2010™.",
+        "description": "Allow your greed to materialize itself.",
+        "unlock": "Defeat the boss 'Ultra Greedier' while playing as 'Lucas'.",
+        "quality": "4",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Shop, Greed_Mode_Not_Allowed.",
+        "type_item": "Active_Item_7_Charges.",
+        "effect": "On pick-up, grants 5-10 pennies to the player. On use, removes 20 pennies from the player and turns all items and pick-ups in the room into their golden variant. For each penny that the player don't have, the player is damaged by half a heart, but the health drain cannot kill the player. This item will cost 30 pennies on shops.",
+        "id": "5.2010.8"
+    },
+    {
+        "name": "Lucas' D6.",
+        "description": "Rerrol into a btter and balanced destiny.",
+        "unlock": "Get all hard mode marks while playing as 'Lucas'.",
+        "quality": "4",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Treasure_Room, Secret_Room, Greed_Mode_Allowed.",
+        "type_item": "Active_Item_5_Charges.",
+        "effect": "On use, will rerrol all item pedestal into an item of the same item pool of the current room, but also rerrol the items into the same quality or higher based on luck, never rerroling into lower quality items if the player's luck is higher than 5. If an item is already quality 4, there is a 25% chance of the item to be converted into 2 quality 2 items whne rerroling it. Both items can be taken instead of being an option.",
+        "id": "5.2010.9"
+    },
+    {
+        "name": "The Mind?.",
+        "description": "I don't now.",
+        "unlock": "Die for the first time while playing as 'Lucas'.",
+        "quality": "1",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Devil_Room, Angel_Room, Devil_Beggar_pool, Ultra_Secret_Room, Greed_Mode_Not_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Will shuffle all item pools (example: Treasure_Room will grant shop items, Angel_Rooms will grant Ultra_Secret_Room items, etc). Will grant a permanent 'Curse of the Lost' that cannot be removed. The chance of another curse/blessing to exist at the same time still exists. This item will cost 1 heart container on devil deals.",
+        "id": "5.2010.10"
+    },
+    {
+        "name": "Joy Injection.",
+        "description": "Inject some sunshine!",
+        "unlock": "Get the 'Spun' while playing as 'Lucas'.",
+        "quality": "2",
+        "transformation": "This item contribute to the 'Spun' transformation.",
+        "item_pools": "Treasure_Room, Boss_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Grants +0.25 damage and -0.1 tears. If playing as 'Lucas', grants +0.1 damage and +0.25 happiness. If playing as 'Tainted Lucas', it grants a -0.1 damage and tears, but grans a +0.3 speed, range and shot speed.",
+        "id": "5.2010.11"
+    },
+    {
+        "name": "Joy Cap.",
+        "description": "It makes you smile!",
+        "unlock": "Get the 'Fun Guy' transformation while playing as 'Lucas'.",
+        "quality": "3",
+        "transformation": "This item contribute to the 'Fun Guy' transformation.",
+        "item_pools": "Treasure_Room, Boss_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "On pick-up, grants a +0.5 happiness/tears up. Whenever an enemy affected by the 'happiness' status effect, he will explode into an small cloud of euphonic spores. If an enemy (of multiple enemies) is caught in this cloud, it will be affected by the 'happiness' effect as well.",
+        "id": "5.2010.12"
+    },
+    {
+        "name": "Good Shit.",
+        "description": "Now that's some <ITEM_NAME>!",
+        "unlock": "Get the 'Oh Crap!' transformation while playing as 'Lucas'.",
+        "quality": "2",
+        "transformation": "This item contributes to the 'Oh Crap!' transformation.",
+        "item_pools": "",
+        "type_item": "",
+        "effect": ".",
+        "id": "5.2010.13"
+    },
+    {
+    "name": "Problematic Mindset.",
+        "description": "It's all my fault and there's nothing I can do about it...",
+        "unlock": "Defeat the boss 'Delirium' while playing as 'Tainted Lucas'.",
+        "quality": "2",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Treasure_Room, Devil_Room, Devil_Beggar_pool, Greed_Mode_Allowed.",
+        "type_item": "Active_Item_4_Charges.",
+        "effect": "Creates a clone of all enemies on the room, but cloned enemies have the 'sadness' effect. Only the cloned enemies will have an 5% chance of dropping a 'Happiness Fragment' pick-up on death. This item will cost 1 heart container on devil deals.",
+        "id": "5.2010.14"
+    },
+    {
+        "name": "Lucas' Contacts.",
+        "description": "Shielded tears?",
+        "unlock": "Defeat the bosses 'Isaac', '???', 'Satan' and 'The Lamb' while playing as 'Tainted Lucas'.",
+        "quality": "1",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Treasure_Room, Beggar_pool, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Grants -0.1 shot speed and +0.1 range. Makes the tears able to block enemy projectiles if the tear has travelled more than 3 tiles. If the item 'Lost Contact' is on the player inventory, makes the tear to be able to defend multiple projectiles without stopping.",
+        "id": "5.2010.15"
+    },
+    {
+        "name": "Depression 2.",
+        "description": ";-;",
+        "unlock": "Defeat the boss 'The Beast' while playing as 'Tainted Lucas'.",
+        "quality": "1",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Treasure_Room, Golden_Chest_pool, Key_Master_pool, Devil_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Grants a 2.5% chance to shoot sadness tears at 0 luck, capping at 10% at 10 luck. This item will cost 1 heart container on devil deals.",
+        "id": "5.2010.16"
+    },
+    {
+        "name": "Lucas' Wrath.",
+        "description": "I can't hold my crap for much longer!",
+        "unlock": "Defeat the boss 'Mother' while playing as 'Tainted Lucas'.",
+        "quality": "3",
+        "transformation": "This item contribute to the 'Leviathan' transformation.",
+        "item_pools": "Wrath miniboss drop, Devil_Room, Devil_Beggar_pool, Ultra_Secret_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Shooting continuously builds a fury meter with 3 stages, increasing damage/tears, but reducing speed/accuracy. For each stage that the plyer gets into, a message will pop on the screen: going from stage 0 to 1: 'small angriness up...'. Going from stage 1 to 2: 'Rage up.'. Going from stage 2 to 3: 'Wrath up!'. Fury stages: Stage 1 (triggered by holding down the fire button for 5 seconds) = The player's tears turns into a reddish color and he gains a flat +1 damage and a +0.2 tears up. Stage 2 (triggered by holding down the fire button for 10 seconds) = The player starts visibly shaking. He gains an additional +2.0 damage up and his tears gain a chance to explode on impact (like the 'Fire Mind' item, but without damaging the player). However, blind rage has a cost: the player suffers a -0.3 speed down and a accuracy penalty (tears fire in a much wider, less predictable cone). While on this stage, the player has a 2.5% chance (at 0 luck, capping at a 10% chance at 10 luck) to fire tears with the 'angriness' tear effect. Stage 3 (triggered by taking any form damage while on stage 2) = The player enters a angry mode, where for 15 seconds (increasing +3 seconds for each time the player takes damage) the player gains a +1.5 damage and +0.1 tears up (with all the other effects from previous stages) and there is a increased chance of 7.5% (at luck 0, capping at a 20% chance at 10 luck) to shoot angriness tears, a +0.5 speed up, a -0.5 shot speed down, a -0.2 range down, a -1 luck down. If the player wants to stop being angry, he needs tostop firing tears fr 1 seconds if he is on stage 1, 2.5 seconds on stage 2 and 5 seconds on stage 3. This item will cost  heart containers on devil deals.",
+        "id": "5.2010.17"
+    },
+    {
+        "name": "White Candle.",
+        "description": "Blessing probability, but at what cost?",
+        "unlock": "Get all hard mode marks while playing as 'Tainted Lucas'.",
+        "quality": "3",
+        "transformation": "This item contribute to the 'Seraphin' transformation.",
+        "item_pools": "Shop, Angel_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "On pick-up, spawn 1 eternal heart. Increases the chance of a blessing to be replaced my an curse by +30%, but also inscreases the chance f an curse to to appear by +25% (because blessings are dependent on curses). If the player has the 'Black Candle' item, all possible curses are replaced by their blessing counterparts. This item will cost 15 pennies on shops.",
+        "id": "5.2010.18"
+    },
+    {
+        "name": "The Body?.",
+        "description": "I feel weak.",
+        "unlock": "Die for the first time while playing as 'Tainted Lucas'.",
+        "quality": "2",
+        "transformation": "This item contribute to the 'Stompy' transformation.",
+        "item_pools": "Devil_Room, Angel_Room, Devil_Beggar_pool, Ultra_Secret_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Grants a weaker 'Pluto' item effect, making the player size and hit smaller, but it will also grant 2-4 broken hearts on pick-up. This item will cost 2 heart containers on devil deals.",
+        "id": "5.2010.19"
+    },
+    {
+        "name": "Melancholy Serum.",
+        "description": "All you fell is sadness...",
+        "unlock": "Get the 'Spun' while playing as 'Tainted Lucas'.",
+        "quality": "2",
+        "transformation": "This item contribute to the 'Spun' transformation.",
+        "item_pools": "Treasure_Room, Boss_Room, Curse_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "On pick-up, grants a +0.4 tears and a -0.3 speed. If playing as 'Lucas', you receive a -0.2 tears and speed, but receive +3 luck. If playing as 'Tainted Lucas' receive normal stats but increases the chance of hooting sadness tears by +20%.",
+        "id": "5.2010.20"
+    },
+    {
+        "name": "Weeping Cap.",
+        "description": "Tears of a fungus.",
+        "unlock": "Get the 'Fun Guy' transformation while playing as 'Tainted Lucas'.",
+        "quality": "2",
+        "transformation": "This item contribute to the 'Fun Guy' transformation.",
+        "item_pools": "Treasure_Room, Boss_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Increases the chance to shoot tears with the 'sadness' effect by +10%. Additionally, if playing as 'Tainted Lucas', whenever the player or an enemy stands on the blue creep generated by sad enemies, Tainted Lucas' draining health will temporarily stop draining.",
+        "id": "5.2010.21"
+    },
+    {
+        "name": "Depressing Pile.",
+        "description": "What a load of sorrow.",
+        "unlock": "Get the 'Oh Crap!' transformation while playing as 'Tainted Lucas'.",
+        "quality": "2",
+        "transformation": "This item contribute to the 'Oh Crap!' transformation.",
+        "item_pools": "Treasure_Room, Key_Master_pool, Greed_Mode_Not_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "All natural poop obstacles generated in rooms have an 50% to be replaced with 'sad poops'. Destroying a sad poop guarantees it to leaves behind a puddle of blue creep for 2 seconds (identical to the 'sadness' tear effect) and has a 1% chance to spawn a 'Happiness Fragment'.",
+        "id": "5.2010.22"
+    },
+    {
+        "name": "Uncertainty.",
+        "description": "You can only be on one side.",
+        "unlock": "Defeat the boss 'Delirium' while playing as 'Tarnished Lucas'.",
+        "quality": "2",
+        "transformation": "This item contribute to the 'Seraphin' and 'Leviathan' transformations.",
+        "item_pools": "Devil_Room, Angel_Room, Greed_Mode_Allowed.",
+        "type_item": "Active_Item_4_Charges.",
+        "effect": "Switches between angelic and demonic states, altering deal generation and some room interactions. Cannot go back into the original form after using the item. If used on the 'Satan' boss fight, satan will take the item from the player and will leave the battle peacefully. f you try to use the item inside the 'Mirror World' on the floors 'Downpour' or 'Dross' while playing as Tarnished Lucas, you will lose the item for the floor and you will activate the 'Mama Mega' item effect. Angelic version function: grants a -0.5 damage, +1 tears, + 3 range, -0.5 shot speed, +0.5 speed and +2 luck and will make all angel deals to have the 'Damocles' item effect, but all items in the devil delas will cost double their usual price, (making 2 heart deals to cost 4 heart containers). Demonic version function: grants a +1 damage up, -0.5 tears, -1 range, +0.5 shot speed, -0.1 speed and -1 luck and will make all devil items either to cost half it's usual value or you are able to get one item for free, but the rest disseapear (like The Lost mechanic). This item will cost 2 heart containers on devil deals.",
+        "id": "5.2010.23"
+    },
+    {
+        "name": "Unfairness.",
+        "description": "Why is everything so unfair?",
+        "unlock": "None.",
+        "quality": "0",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "None.",
+        "type_item": "Passive_Item.",
+        "effect": "Exclusive to the unlock method of 'Tarnished Lucas'. Impossible to get in any ways without being the unlock method. Will grant a single-use of the 'Holy Mantle' item for each champion enemy or boss killed. Can stack up to 3 holy mantles at max.",
+        "id": "5.2010.24"
+    },
+    {
+        "name": "Acceptance.",
+        "description": "Fate accepted.",
+        "unlock": "None.",
+        "quality": "0",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "None.",
+        "type_item": "Active_Item_12_Charges.",
+        "effect": "Exclusive to Tarnished Lucas. Impossible to get in any ways except on Tarnished Lucas' circunstances. Forces the player to stay on the Soul State of Tarnished Lucas until the item is charged. When fully charged and used, the item will be deleted, Tarnished Lucas will go back into his Body State and it will be granted the 'Uncertainty' item on the pocket-active item of Tarnished Lucas.",
+        "id": "5.2010.25"
+    },
+    {
+        "name": "Dead Ringer.",
+        "description": "French Laugh Galore.",
+        "unlock": "Defeat the bosses 'Isaac', '???', 'Satan' and 'The Lamb' while playing as 'Tarnished Lucas'.",
+        "quality": "3",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Treasure_Room, Shop, Secret_Room, Devil_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Grants an extra life to the player on pick-up. Nullifies the first damage on the room, camouflaging you for 2.5 seconds and granting a decaying +0.5 speed. When the player dies, he recieves a temporary +1.5 damage and speed up, as well as making yourself camouflaged for 10 seconds. While camoflauged, all enemies in the room are affected by the 'confusion' effect. The damage and speed boost is depleted over the time of 2.5 seconds, but only when the player stop being camouflaged. To stop being camouflaged, either wait the 10 seconds timer or shoot a tear. The damage and speed doesn't deplect when you are camouflaged. After the death, the item have a +5% chance of being deleted from the player's inventory, starting with 0% and increasing until hitting 100%. When you die, there is a 20% chance of you reviving with the 'Spy Laugh' sound from TF2. For each death, the chance of the 'Spy Laugh' sound to be executed are increased in +10%. Every time the item appears on an item pedestal, it will make the 'TF2 notification' sound effect. This item will cost 30 pennies on shops and 2 heart containers on devil deals.",
+        "id": "5.2010.26"
+    },
+    {
+        "name": "Holy Bombs.",
+        "description": "Holy Blast +5 bombs.",
+        "unlock": "Defeat the boss 'Mega Satan' while playing as 'Tarnished Lucas'.",
+        "quality": "2",
+        "transformation": "This item contribute to the 'Seraphin' transformation.",
+        "item_pools": "Treasure_Room, Angel_Room, Bomb_Beggar_pool, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "On pick-up, will grant 5 bombs to the player. Makes all bombs placed by the player to not detonate on a timer, but instead acting as proximity mines, waiting indefinitely until an enemy walks near them. Bombs now explode into a cross-blast of holy light (like the 'Revelation' item) that stays active for 2.5 seconds. If you leave and re-enter the room, the bombs will explode on the usual timer., but without the holy blast.",
+        "id": "5.2010.27"
+    },
+    {
+        "name": "Heaven's Toll.",
+        "description": "Salvation isn't free.",
+        "unlock": "Defeat the boss 'Mom's Heart/It Lives!' while playing as 'Tarnished Lucas'.",
+        "quality": "1",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Shop, Angel_Room, Devil_Room, Curse_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Grants the 'Goat Head' item effect, but makes all angel deals to cost money instead of being free. Also makes devil deals possible to get, but they are 50% less probable rather than angel deals, but makes at least 0-2 devil deal items to be free. This item costs 15 pennies on shops and 1 heart container on devil deals.",
+        "id": "5.2010.28"
+    },
+    {
+        "name": "Dementia.",
+        "description": "Did... didn't I already see that before?",
+        "unlock": "Get all hard mode marks  while playing as 'Tarnished Lucas'.",
+        "quality": "2",
+        "transformation": "This item contribute to a random transformation.",
+        "item_pools": "Any item pool, not Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "When picked up, the player are able to get any items that is on their inventory and items that the player previously saw, but didn't get (example: an item in the shop that you didn't were able to buy). Make all items to have a 50% chance of being from random item pools when spawned/rerroled. The player is able to see items that are already on his invetory, mening you can get multiple copies of an items naturally.",
+        "id": "5.2010.29"
+    },
+    {
+        "name": "The Soul?",
+        "description": "I am nothing.",
+        "unlock": "Die for the first time while playing as 'Tarnished Lucas'.",
+        "quality": "3",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Devil_Room (costs 2 heart containers), Angel_Room, Devil Beeggar pool, Ultra_Secret_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Will make all items that costs heart containers to be completly free, but it will spawn Dark/Tainted Esau for the rest of your run. Dark/Tainted Esau will not turn you into a ghost when he touches you, but he will deal double the damage to the player, but also will grant a permanente 'Curse of Fragility' that cannot be removed. The 'Anima Sola' item will lock Dark/Tainted Esau in place, but it will be removed from your inventory after the first use. The chance of another curse/blessing to exist at the same time still exists.",
+        "id": "5.2010.30"
+    },
+    {
+        "name": "Cracked Vial.",
+        "description": "Power at a broken cost.",
+        "unlock": "Get the 'Spun' transformation while playing as 'Tarnished Lucas'.",
+        "quality": "3",
+        "transformation": "This item contribute to the 'Spun' transformation.",
+        "item_pools": "Treasure_Room, Boss_Room, Devil_Room, Ultra_Secret_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "On pick-up grants +1 damage up and +0.5 tears up, but also grants a broken heart. This item will cost 1 heart container on devil deals.",
+        "id": "5.2010.31"
+    },
+    {
+        "name": "Limbo Truffle.",
+        "description": "It can't decide how it tastes.",
+        "unlock": "Get the 'Fun Guy' transformation while playing as 'Tarnished Lucas'.",
+        "quality": "3",
+        "transformation": "This item contributes to the 'Fun Guy' transformation.",
+        "item_pools": "Secret_Room, Curse_Room, Ultra_Secret_Room, Greed_Mode_Allowed.",
+        "type_item": "Active_Item_3_Charges.",
+        "effect": "On use, swaps your damage and tears stats (example: if used with the item 'Soy Milk', you receive a big damage up, but an big tears down as well).",
+        "id": "5.2010.32"
+    },
+    {
+        "name": "Schrödinger's Scat.",
+        "description": "Methodologically Impossible!",
+        "unlock": "Get the 'Oh Crap!'transformation while playing as 'Tarnished Lucas'.",
+        "quality": "3",
+        "transformation": "This item contribute to the 'Oh Crap!' transformation.",
+        "item_pools": "Secret_Room, Curse_Room, Ultra_Secret_Room, Greed_Mode_Allowed.",
+        "type_item": "Active_Item_2_Charges.",
+        "effect": "On use, spawns a 'uncertain poop'. If this poop is destroyed by the player while they do not have flight, ithas a high chance of dropping black hearts or random coins. If it is destroyed while the player has flight, it has a high chance of dropping eternal hearts or a random ick-up.",
+        "id": "5.2010.33"
+    },
+    {
+        "name": "Opened Box.",
+        "description": "The chaos is set free...",
+        "unlock": "Defeat the boss 'Delirium' while playing as 'Pandora'.",
+        "quality": "1",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Devil_Room, Devil_Beggar_pool, Greed_Mode_Allowed.",
+        "type_item": "Active_Item_3_Charges.",
+        "effect": "On use, it will converts all pick-ups in the room into their corrupted pick-up variants. Using the item while corrupted pick-ups are also in the room will turn them into their normal courterparts, with the usual chance of being a variant. This item will cost 1 heart container on devil deals.",
+        "id": "5.2010.34"
+    },
+    {
+        "name": "Pandoras' Curse.",
+        "description": "Embrace the brokenness.",
+        "unlock": "Defeat the 'Boss Rush' while playing as 'Pandora'.",
+        "quality": "2",
+        "transformation": "This item contribute to the 'Leviathan' transformation.",
+        "item_pools": "Devil_Room, Curse_Room, Hell Game, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Grants +1 damage, the chance of shooting ters with the 'angriness' tear effect. Taking damage has a 33.33% chance of granting a half broken heart instead of depleting normal health. This item will cost 1 heart container in devil deals.",
+        "id": "5.2010.35"
+    },
+    {
+        "name": "Cursed Path.",
+        "description": "Wicked power at a steep cost.",
+        "unlock": "Defeat the boss 'The Lamb' while playing as 'Pandora'.",
+        "quality": "3",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Devil_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "You can now take devil deal items even if you do not have the health to pay for them, however, for every heart container you don't have, you receive 1 cursed broken heart instead. If a 2-heart deal is taken while you only have 1 heart, you lose the heart and gain 1 cursed broken heart. It grants a half soul heart if you would normally die due to lack of health. This item will cost 2 red heart containers.",
+        "id": "5.2010.36"
+    },
+    {
+        "name": "Polarity switcher.",
+        "description": "Switch your future.",
+        "unlock": "Defeat the boss 'Mom's Heart/It Lives!' while playing as 'Pandora'.",
+        "quality": "3",
+        "transformation": "This item contribute to the 'Bookworm' transformation.",
+        "item_pools": "Shop, Ultra_Secret_Room, Library, Greed_Mode_Allowed.",
+        "type_item": "Active_Item_5_Charges.",
+        "effect": "On use, this item will make your consumable to be changed between it's 'good' and 'bad' counterpart. Pills: Make all good/bad pills to turn into their bad/good variant. Make all cards to turn into their reversed variant. Makes all runes to turn into either a blank rune or a black rune (50% each). Makes all SOul Stones to turn into their essence stone counterparts. If an character don't have an essence (like Azazel, Lilith, etc), it will turn into either a blank rune or a black rune (50%). Happiness Fragments will turn into Incarnation of Despairs and vice-versa. This item will cost 10 pennies on shops.",
+        "id": "5.2010.37"
+    },
+    {
+        "name": "Corrupted Quarter.",
+        "description": "+25 coins?",
+        "unlock": "Defeat the boss 'Utra Greed' while playing as 'Pandora'.",
+        "quality": "0",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Treasure_Room, Devil_Room, Golden_Chest_pool pool, Red_Chest_pool pool, allowed on Greed/Greedier mode.",
+        "type_item": "Passive_Item.",
+        "effect": "On pick-up, spawns 25 corrupted pennies around the player. Thi item will cost 1 heart container on devil deals.",
+        "id": "5.2010.38"
+    },
+    {
+        "name": "The Pendulum.",
+        "description": "Constant Shift.",
+        "unlock": "Defeat the boss '???' while playing as 'Pandora'.",
+        "quality": "2",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Treasure_Room, Angel_Room, Red_Chest_pool, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Every 10 seconds, your tear effects automatically swap. For 10 seconds, you fire piercing, high-velocity light tears with angelic look, then, it swaps to slow, massive, high-damage dark tears with a demonic look, then, goes back into the player usual tears. The cycle restart infinitely, with 100 seconds of each cycle.",
+        "id": "5.2010.39"
+    },
+    {
+        "name": "Restored Heart.",
+        "description": "A fragile state of mind.",
+        "unlock": "Defeat the boss 'Mother' while playing as 'Pandora'.",
+        "quality": "2",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Treasure_Room, Angel_Room, Secret_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Grants a stat boost that changes every time you enter a new room. An colored icon above the player's head will tel which effect it is: Happy state (happy icon): Grants -1.75 damage, +1.5 fire rate, -1 range, -1.1 shot speed, +0.3 speed, +2 luck and makes your tears to have a 10% chance to charm enemies on hit. Sad State (sad icon): Grants +1 damage, -0.25 fire rate, +0.5 range, +0.5 shot speed, -1 luck and makes the player drop blue creep as you walk. Angry state (angry icon): Grants +2 damage, -0.5 fire rate, +1 range, +1 shot speed, +0.2 speed, -0.25 luck. If playing as 'Lucas', his natural happiness stat dictates which state is active instead of it being random.",
+        "id": "5.2010.40"
+    },
+    {
+        "name": "Greed's Taint.",
+        "description": "Cursed wealth.",
+        "unlock": "Defeat the boss 'Utra Greedier' while playing as 'Pandora'.",
+        "quality": "3",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Shop, Devil_Room, Greed_Mode_Allowed.",
+        "type_item": "Active_Item_4_Charges.",
+        "effect": "On use, you will hold the item over your head. Pressing any fire buttons will make you shoot shoot an dark-gold brimstone-looking laser that deals 1/3 of the player's damage in the selected direction. Hitting an enemy makes them to turn into golden statues (like the 'Midas Touch'), but on death they drop 1-3 corrupted pennies. Normal enemies are affected by the effect for 15 seconds and bosses for 7.5 seconds. This item will cost 30 pennies on shops and 2 heart contaniners on devil deals.",
+        "id": "5.2010.41"
+    },
+    {
+        "name": "Over-Used Battery.",
+        "description": "Negative charges with a cost...",
+        "unlock": "Defeat the boss 'Hush' while playing as 'Pandora'.",
+        "quality": "2",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Shop, Ultra_Secret_Room, Crane_Game, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Allows the player to have negative charges by using his active item while notfully charged or not charged at all. When the player goes to the next floor, for each negative charge the player has, he takes half a heart of damage. The damage can kill the player, but any kind of 'Holy Mantle' instance counts as 1 hit of damage. Anything more than 3 negative charges kills The Lost/Tainted Lost.",
+        "id": "5.2010.42"
+    },
+    {
+        "name": "Emocional Cocktail.",
+        "description": "A taste of everthing.",
+        "unlock": "Get the 'Spun' transformation while playing as 'Pandora'.",
+        "quality": "3",
+        "transformation": "This item contribute to the 'Spun' transformation.",
+        "item_pools": "Treasure_Room, Devil_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Whenever you take damage, you gain a +0.2 damage and +0.3 tears for the current room, but also receive 1 half broken heart when damaged (the effect can stack if you take damage multiple times in the same room). For every 3 rooms cleared without taking damage, 1 broken heart will be removed and converts it into a small stat upgrade. The possible stat upgrades are: +0.05 damage, +0.02 tears, +0.03 speed and +0.25 luck. This item will cost 1 heart container on devil deals.",
+        "id": "5.2010.43"
+    },
+    {
+        "name": "Corrupted Spore.",
+        "description": "Spreading the infection.",
+        "unlock": "Get the 'Fun Guy' transformation while playing as 'Pandora'.",
+        "quality": "3",
+        "transformation": "This item contribute to the 'Fun Guy' transformation.",
+        "item_pools": "Treasure_Room.",
+        "type_item": "Passive_Item.",
+        "effect": "Grants the player the 'angriness' tear effect. Whenever an enemy afflicted with 'angriness' is killed, they release a dark spore. If this spore touches any pick-up (such as bombs, keys or pennies, cards, etc.) on the floor, it instantly turns it into its corrupted variant.",
+        "id": "5.2010.44"
+    },
+    {
+        "name": "Demonic Dung.",
+        "description": "It burns...",
+        "unlock": "Get the 'Oh Crap!' transformation while playing as 'Pandora'.",
+        "quality": "1",
+        "transformation": "This item contribute to the 'Oh Crap!' transformation.",
+        "item_pools": "Treasure_Room, Ultra_Secret_Room, Greed_Mode_Not_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Destroying any poop has a 10% chance to spawn a corrupted pick-up. Additionally, if any enemy touches an intact poop, they instantly gain the 'angriness' effect.",
+        "id": "5.2010.45"
+    },
+    {
+        "name": "Sealed Box.",
+        "description": "The chaos is contained... for now.",
+        "unlock": "Defeat the boss 'The Beast' while playing as 'Pandora'.",
+        "quality": "1",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Devil_Room, Devil_Beggar_pool, Curse_Room, Greed_Mode_Allowed.",
+        "type_item": "Active_Item_Single_Use.",
+        "effect": "On use, spawn either the 'Pandora's Box' item, 3-5 random corrupted pick-ups, the 'Chaos' item or damages the player by 1 full heart. This item will cost 1 heart container on devil deals.",
+        "id": "5.2010.46"
+    },
+    {
+        "name": "Shattered Soul.",
+        "description": "Corruption = Power.",
+        "unlock": "Defeat the boss 'Delirium' while playing as 'Tainted Pandora'.",
+        "quality": "2",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Devil_Room, Devil_Beggar_pool, Greed_Mode_Allowed.",
+        "type_item": "Active_Item_3_Charges.",
+        "effect": "On use, it will converts 1 red heart container or 2 soul/black hearts into an broken heart, but for each broken heart garnted, the player also  receives a stackable +0.10X damage multiplier. Removing the broken hearts also removes the damage multiplier. This item will cost 1 heart container on devil deals.",
+        "id": "5.2010.47"
+    },
+    {
+        "name": "Curseed Schackles.",
+        "description": "Power is suffering.",
+        "unlock": "Defeat the boss 'The Beast' while playing as 'Tainted Pandora'.",
+        "quality": "3",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Devil_Room, Curse_Room, Hell Game, Ultra_Secret_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Grants 2 broken hearts on pick-up. For every broken heart the player currently has from any source, they gain a +0.50 damage and +0.15 tears up, but if the player manages to remove a broken heart, they lose the corresponding stat boost. This item will cost 2 heart containers on devil deals.",
+        "id": "5.2010.48"
+    },
+    {
+        "name": "Mom's Spite.",
+        "description": "She hates you!",
+        "unlock": "Defeat the boss 'Mother' while playing as 'Tainted Pandora'.",
+        "quality": "2",
+        "transformation": "This item contribute to the 'Yes Mother?' transformation.",
+        "item_pools": "Treasure_Room, Devil_Room.",
+        "type_item": "Passive_Item.",
+        "effect": "Spawns a floating, glitchy red baby that follows you and fires angriness tears 1.25 times per seconds. If the player has 2 or more broken hearts, 'Mother's Spite' becomes enraged, firing a triple-shot spread instead at 1.11 times per second. This item will cost 1 heart container on devil deals.",
+        "id": "5.2010.49"
+    },
+    {
+        "name": "Personality Disorder.",
+        "description": "Embrace your other self...",
+        "unlock": "Defeat the bosses 'Isaac', '???', 'Satan' and 'The Lamb' while playing as 'Tainted Pandora'.",
+        "quality": "2",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Devil_Room, Ultra_Secret_Room, Greed_Mode_allowed.",
+        "type_item": "Active_Item_Single_Use.",
+        "effect": "For the current floor, the player turns into the reversed version of the characetr he is currently playing as (normal turns into tainted variants and vice-versa). You still keep all the items that you obtained during your run after changing characters, but the player will lose all of the starting items/trinkets/pick-ups and receive the reserve variants staring items/trinkets/pick-ups. On the next floor, the player's character will turn into his previous version and a quality 3/4 will spawn close to the player, but you will lose 1 passive item, randomly selected. This item will cost 2 heart containers in devil deals.",
+        "id": "5.2010.50"
+    },
+    {
+        "name": "Fragile Formula.",
+        "description": "Handle with care!",
+        "unlock": "Get the 'Spun' transformation while playing as 'Tainted Pandora'.",
+        "quality": "1",
+        "transformation": "This item contribute to the 'Spun' transformation.",
+        "item_pools": "Treasure_Room, Boss_Room, Golden_Chest_pool, Greed_Mode_Not_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "On pick-up, grants a +0.5 to all primal stats (damage, tears, speed, range, luck and shot speed), but also makes the player to take double damage. If the player clears 3-5 rooms without taking damage, the double damage effect disseapears.",
+        "id": "5.2010.51"
+    },
+    {
+        "name": "Shattered Bolete.",
+        "description": "Pain brings power... or not?",
+        "unlock": "Get the 'Fun Guy' transformation while playing as 'Tainted Pandora'.",
+        "quality": "2",
+        "transformation": "This item contribute to the 'Fun Guy' transformation.",
+        "item_pools": "Devil_Room, Curse_Room, Hell Game, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Whenever the player gains a broken heart (or a half broken heart), you release a massive, room-wide toxic spore explosion. This explosion deals 3x your current damage to all enemies close to you. This item will cost 1 heart container on devil deals.",
+        "id": "5.2010.52"
+    },
+    {
+        "name": "Broken Stool.",
+        "description": "A fragile mess.",
+        "unlock": "Get the 'Oh Crap!' transformation while playing as 'Tainted Pandora'.",
+        "quality": "1",
+        "transformation": "This item contribute to the 'Oh Crap!' transformation.",
+        "item_pools": "Treasure_Room.",
+        "type_item": "Active_Item_1_Charge.",
+        "effect": "Instantly destroys all poops in the current room. For every poop destroyed this way, you are granted a temporary half broken heart that lasts until you leave the room. If the temporary broken hearts would kill the player, it will let him leave, but the player will stay 1 hit from death.",
+        "id": "5.2010.53"
+    },
+    {
+        "name": "Repaired Soul.",
+        "description": "I'm going to be fine...",
+        "unlock": "Defeat the boss 'Delirium' while playing as 'Tarnished Pandora'.",
+        "quality": "3",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Angel_Room, Devil_Room, Ultra_Secret_Room, Greed_Mode_Allowed.",
+        "type_item": "Active_Item_8_Charges.",
+        "effect": "On use, it will remove 1 broken heart and grant a permanent small stat up for every broken heart removed. All possible stats up are +0.05 damage, +0.02 fire rate, +0.03 speed, +0.25 luck, but if used while the player does not have any broken hearts, nothing happens. This item will cost 1 heart container on devil deals.",
+        "id": "5.2010.54"
+    },
+    {
+        "name": "Scales of Equilibrium.",
+        "description": "Balance your soul.",
+        "unlock": "Defeat the boss 'Mega Satan' while playing as 'Tarnished Pandora'.",
+        "quality": "4",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Devil_Room, Ultra_Secret_Room, Greed_Mode_allowed.",
+        "type_item": "Active_Item_4_Charges.",
+        "effect": "On use, converts all current broken Hearts into soul hearts. For every broken heart converted this way, it spawns a random pick-up on the floor and grants a small stat up (like the 'Void' item), but if used while the player has no broken hearts, it consumes 1 soul heart or 1 red heart container to grant 1 broken heart. If any heart is transformed into a broken heart, it grants a 1.5X damage multiplier and the 'Blessing of Robustness' effect for the current room. This item will cost 2 heart containers on devil deals.",
+        "id": "5.2010.55"
+    },
+    {
+        "name": "Final Judgement.",
+        "description": "My death is their death also!",
+        "unlock": "Defeat the boss 'The Beast' while playing as 'Tarnished Pandora'.",
+        "quality": "4",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Devil_Room, Angel_Room, Ultra_Secret_Room, Greed_Mode_Not_Allowed.",
+        "type_item": "Active_Item_12_Charges.",
+        "effect": "On use, insta-kill all non-boss enemies on the current room. If used on an boss, deals 3/4 of the boss HP, but grants 1 broken heart if used on an enemy, 2 if used on an boss and 3 if used on both or in any final boss. This item will cost 2 heart containers on devil deals.",
+        "id": "5.2010.56"
+    },
+    {
+        "name": "Blessing of the Martyr.",
+        "description": "Faith up...!",
+        "unlock": "Defeat the bosses 'Isaac', '???', 'Satan' and 'The Lamb' while playing as 'Tarnished Pandora'.",
+        "quality": "3",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Angel_Room.",
+        "type_item": "Passive_Item.",
+        "effect": "Overrides the effects of the 'Curse of Fragility' and 'Curse of the Unknown' for the rest of the run. Whenever you enter an unexplored room, you gain a temporary Holy Mantle shield for that room only. If the shield breaks, light beams that damage enemies fall from the sky (like the 'Crack the Sky' item), but if the shield stays intact, you recieve +0.05 luck.",
+        "id": "5.2010.57"
+    },
+    {
+        "name": "Guppy's Heart.",
+        "description": "A shattered beat.",
+        "unlock": "Defeat the boss 'Mother' as 'Tarnished Pandora'.",
+        "quality": "2",
+        "transformation": "This item contribute to the 'Guppy', 'Beelzebub' and 'Spider Baby' transformations.",
+        "item_pools": "Devil_Room, Curse_Room, Red_Chest_pool, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Whenever the player receives a broken heart from any source, the third heart 'heals' itself and explode in a fart cloud (similar to the 'Butter Bean' item), spawning 6-8 blue flies and/or 4-8 blue spiders. For every broken heart the player currently has in their health bar, the contact damage of all blue flies is increased by +15%. If the player manages to heal a broken heart, they lose the fly damage buff for that specific heart, but the blue flies and spider already spawned will remain. This item will cost 1 heart container on devil deals.",
+        "id": "5.2010.58"
+    },
+    {
+        "name": "Equilibrium Extract.",
+        "description": "Shatter and mend, all at once!",
+        "unlock": "Get the 'Spun' transformation while playing as 'Tarnished Pandora'.",
+        "quality": "3",
+        "transformation": "This item contribute to the 'Spun' transformation.",
+        "item_pools": "Treasure_Room, Devil_Room, Secret_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Whenever you take damage, the player gains a +0.2 damage up and +0.5 tears up for the current room, but also receive 1 half broken heart(this effect can stack if you take damage multiple times in the same room). For every 3 rooms cleared without taking damage, the item will 'mend' you, removing 1 broken heart bar and converts it into a small stat upgrade. The possible stat upgrades are: +0.05 damage, +0.02 tears, +0.03 speed and +0.25 luck. This item will cost 1 heart container on devil deals.",
+        "id": "5.2010.59"
+    },
+    {
+        "name": "Equalized Enoki.",
+        "description": "Perfectly balanced growth.",
+        "unlock": "Get the 'Fun Guy' transformation while playing as 'Tarnished Pandora'.",
+        "quality": "4",
+        "transformation": "This item contribute to the 'Fun Guy' and 'Seraphin' transformations.",
+        "item_pools": "Treasure_Room, Angel_Room, Secret_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Whenever you remove broken hearts in any way, you receive permanent flat stat upgrades (+0.05 damage, +0.02 tears, +0.03 speed, or +0.25 luck). If you have an item or are playing as an character that natturallys restores broken hearts and receives stats because of the 'broken hearts healing proccess', the stat ups are doubled.",
+        "id": "5.2010.60"
+    },
+    {
+        "name": "Balanced Biosolids.",
+        "description": "Recycled relief.",
+        "unlock": "Get the 'Oh Crap!' transformation while playing as 'Tarnished Pandora'.",
+        "quality": "3",
+        "transformation": "This item contribute to the 'Oh Crap!' transformation.",
+        "item_pools": "Secret_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "If the player destroys any kind of poop while having broken hearts, it will instantly remove a half broken heart from the player's health bar. However, unlike the 'Repaired Soul' item, removing broken hearts this way does not grant the permanent flat stat upgrades.",
+        "id": "5.2010.61"
+    },
+    {
+        "name": "Corrupted Coprolite.",
+        "description": "Toxic waste...",
+        "unlock": "Defeat the 'Corruption' miniboss while playing as 'Blue Baby'.",
+        "quality": "2",
+        "transformation": "This item contribute to the 'Oh Crap!' transformation.",
+        "item_pools": "Treasure_Room, Shell_Game, Greed_Mode_Allowed.",
+        "type_item": "Active_Item_2_Charges.",
+        "effect": "On use, spawn a 'corrupted poop'. When the 'corrupted poop' is destroyed by the player's tears and/or bombs, it has a 60% chance to drop 1-2 corrupted pick-ups. If the player is within a 2-tile radius from the poop and destroys the poop, the poop will explode, not only deating damage to te player and enemies close to it, but also inflicting 1 half broken hear on the player's health bar.",
+        "id": "5.2010.62"
+    },
+    {
+        "name": "Bob's thoughts.",
+        "description": "Explosive mindset.",
+        "unlock": "Unlocked by default'.",
+        "quality": "2",
+        "transformation": "This item contribute to the 'Bob' transformations.",
+        "item_pools": "Treasure_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "On pick-up, will make all of the player tears to have an luck-based chance of shooting poion tears, capping at 100% on 11 luck. When taking damage, the next tear will be an 'Ipecac' tear instead of an normal tear. This effect only stacks for 3 tears. If 4 or more 'Ipecac' tears are stacked, when the player shoots, he will explode himself and will shoot all of his 'Ipecac' tears into random directions. If the player stacks 6 or more 'Ipecac' tears, we will instantly shoot them out instead of needing to fire any tears for the effect to work.",
+        "id": "5.2010.63"
+    },
+    {
+        "name": "Certainty.",
+        "description": "Be sure of yourself.",
+        "unlock": "Use the 'Uncertainty' item while on the 'Satan' boss fight.",
+        "quality": "4",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Ultra_Secret_Room, Greed_Mode_Allowed.",
+        "type_item": "Active_Item_Single_Use.",
+        "effect": "On use, it will modify the current character's mechanic in some way (doesn't work on Tarnished characters): Isaac: rerroling item in any way will have an 70% chance of using the 'Soul of Isaac' effect. Magdalene: places the 'Yum Heart' item into her pocket-active slot and makes so that every time she uses it while on full health, she gets a half soul heart per use. Cain: Grants him a luck multiplier of 2X. Judas: Fully charges the 'Book of Belial' item when entering a boss, makes the 'Book of Belial' to have an smaller charge and puts the 'Book of Belial' into his pocket-active item slot. Blue Baby: makes the item 'The Poop' to go into his pocket-active item and makes all blue flies and spiders to only attack when Blue Baby is shooting tears. Eve: Makes it possible to her to get the 'Whore of babylon' effect on 2 red hearts or less. Sansom: Makes all procs of 'Bloody Lust' to have an 1.5X multiplier. Azazel: Grants an 1.35X range multiplier and adds an 'Range Up' pill into the pill rotation. Lazarus & Lazarus Risen: Grants a 7.5% chance of not losing the extra life on death and have a 25% chance of not losing an heart container on revive. Eden: Rerrols her stats, but only or more and never for less than what she already previously had. The Lost: Grants a 20% chance of, when hit, his Holy Mantle explodes, dealing 200 damage to enemies around him, also places his 'Eternal D6' is his pocket-active item. Lilith: Everytime Lilith takes any damage, there is an 25% chance of using the 'Tammy's Head' item effect, but also places the 'Box of Friends' item into her pocket-active item. Keeper: GRants +1 empty coin container and spawn 1-5 random coins around him, also places the 'Wooden Nickel' item in his pocket-active item. Apollyon: Places 'Void' into his pocket-active item and for every 5 active items that he voids, he spawns an Passive_Item  of a random item pool close to him. The Forgotten & The Soul: IF them hold the fire button for longer, they will start charging an extra charge bar, an after releasing the fire button with that extra bar charged, The Forgotten shoots an 'Polyphemus'-styled tear and The Soul uses The Forgotten bone club. Bethany: Her wisps deals 2X contact and tear damage and will be closer to her. Jacob & Esau: Now both brothers will share the same inventory and stats, leaving health, trinket and active items effects as the only things that is individual for each brother. Lucas: Makes all 'Tears Up' efffects to increase his happiness. Pandora: Makes her to have a 10% chance of not turning into her demon form if an corrupted pick-up is collected. Tanited Isaac: Grants +8 inventory spaces and makes his birthright to have a 5% chance of appering on any item pool. Tainted Magdalene: Makes all of her hearts to not drain anymore and makes her not lose deal chance from any source of damage while keeping the constant red creep under her. Tainted Cain: All items have a 50% chance of being normally collected by him, but if he doesn't want the collcted item, he can use the 'Bag of Craftting' during the pick-up item animation to transform the item into way more pick-ups than usual. Tainted Judas: Now he can shoot tears during he effect of the 'Dark Arts' effect. Tainted Blue Baby: He can use bombs normally by pressing the drop button, you can switch between poop mode and bombs mode, but using a bomb makes his poop inventory to lose a random poop her use. Tainted Eve: She will not drain her health down to half heart, instead she will drain if down to 1 heart and a half and if she's get down to half a heart, she will instantly use the 'Sumptorium' item. Tainted Sansom: He can control when the 'Berserk!' effect will be executed by giving him the 'Berserk!' item on his pocket-active item. Tainted Azazel: His 'Brimstone' will have double the width and 1.20X damage multiplier. Tainted Lazarus/Dead Tainted Lazarus: They will not switch characters when cleaning rooms, intead, them will swicth when killing a boss or by usin the 'Flip' item. Tainted Eden: All items from quality 3 will have a 50% chance of not being rerroled and quality 4 item have a 80% chance of not being rerroled. Tainted Lost: If he enters a floor without an holy mantle/holy card, there's a 25% chance of an random card to spawn on the ground close to him. Tainted Lilith: Tainted Lilith is able to shoot tears with Gello, but with a 0.35X tears multiplier. Tainted Keeper: All items that are not inside the shop will have an 50% chance of not being on sale. Tainted Apollyon: All of Tainted Apollyon's tear effects are inflicted into all of their locusts. Tainted Forgotten/Tainted Soul: Every time Tainted Soul get hit, Tainted Forgotten makes an small jump in the direction of Tainted Soul (like the 'How to Jump' item) but also when hit, Tainted Soul shoot an tear that has homing and infinite range. Tainted Bethany: All of her 'Lemegeton' wisps have 1.5X health. Tainted Jacob: Tainted Esau will take longer to charge his attack and Tainted Jacob's soul will have a 'Wooden Cross' effect (one 'Holy Mantle' per floor). Tainted Lucas: His draining hearts will take 7.5 seconds to drain. Tainted Pandora: While on her human state, she keeps her stat boosts.",
+        "id": "5.2010.64"
+    },
+    {
+        "name": "A Bucket.",
+        "description": "Dear God...",
+        "unlock": "Have the 'Ipecac', The 'Consientious Objector' and the 'Dead Ringer' items at the same time while playing as either 'Lucas' or 'Tainted Lucas'.",
+        "quality": "4",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Secret_Room, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Makes all enemies 50% more transparent and grants a permanent 'Curse of Darkess' effect, but also grants a 1.7X damage multiplier, a -0.2 shot speed and speed down.",
+        "id": "5.2010.65"
+    },
+    {
+        "name": "Corrupted Soul.",
+        "description": "That's your soul, right?",
+        "unlock": "None.",
+        "quality": "0",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "None.",
+        "type_item": "Useless_Pocket_Active_Item.",
+        "effect": "Exclusive to the unlock method of 'Tarnished Pandora'. Impossible to get in any ways without being the unlock method. If picked up, the player will be forced to unlock Tarnished Pandora (turning the current run into an challenge run) and will also force the shop of the current floor to have the 'Corruption' miniboss inside of it. It will be deleted from the player's pocket-active item slot when the 'Corrupted Soul' item is collected. The item itself is useless.",
+        "id": "5.2010.66"
+    },
+    {
+        "name": "Null.",
+        "description": "Null",
+        "unlock": "Null.",
+        "quality": "Null.",
+        "transformation": "Null.",
+        "item_pools": "Null.",
+        "type_item": "Null.",
+        "effect": "Null.",
+        "id": "5.2010.67"
+    },
+    {
+        "name": "Corrupted Essence.",
+        "description": "Down the way you go...",
+        "unlock": "None",
+        "quality": "0",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "None.",
+        "type_item": "Active_Item_2_Charges.",
+        "effect": "Exclusive to the unlock method of 'Tarnished Pandora'. Impossible to get in any ways without being the unlock method. On oick-up, will delete the 'Corrupted Soul' item and will replace it, being on the pocket-active item slot. Has the same use as the 'Shattered Soul' item.",
+        "id": "5.2010.68"
+    },
+    {
+        "name": "No, thanks!.",
+        "description": "A normal re-start.",
+        "unlock": "Unlock anything from the mod.",
+        "quality": "0",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "None.",
+        "type_item": "Active_Item_Single_Use.",
+        "effect": "This item will always spawn on the starting room of the run, leaving and re-entering the room will make the item respawn (also, is impossible to rerrol/Void/Abyss the item, and it will not have any kind of special wisp from the 'Book of Virtudes' item). On use, it will restart the run (like the 'R-Key' item), but it will restart the run on the exact same seed (not changing anything). The item will remove all of the player's items and restart the run with the exact same character. On this restarted run, it will be impossible to anything from a mod to spawn, forcing the run to be played normally. Forcing item to spawn (such as from the debug menu, other mods, the 'Death Certificate' item, etc) is a option, making this item to be an perfect option to any youtuber to play an normal TBOI run with only 1 modded item.",
+        "id": "5.2010.69"
+    },
+    {
+        "name": "Moses' Staff.",
+        "description": "From Egypt to the Promised Land!",
+        "unlock": "Unlocked by default'.",
+        "quality": "3",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Treasure_Room, Angel_Room, Greed_Mode_Allowed.",
+        "type_item": "Active_Item_1_Charge.",
+        "effect": "On use, creates a series of waves that repel enemies, move pick-ups and destroys obstacles. The waves spawn in the middle of the room, and end when tocuhing the top and bottom walls of the same room. It causes 2.5 damage per second on grounded enemies and 1 damage on non-grounded enemies, and non-grounded enemies are affected with 'slowness' for 7.5 econds after the waves are gone.",
+        "id": "5.2010.70"
+    },
+    {
+        "name": "Quadruple Minory.",
+        "description": "Disadvantage = Advantage.",
+        "unlock": "Unlocked by default'.",
+        "quality": "3",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Treasure_Room, Greed_Mode_Not_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "On pick-up the player receives +1 damage, +0.15 speed and +1 luck depending of how much pick-ups and hearts them have. If the player has less than 20 pennies, the recieves +1 damage, +0.15 speed and +1 luck. If the player has less than 5 bombs, the stat bonus is doubled. If the player has less than 3 keys, the stat bonus is tlipled. If the player has less than 4 heart containers, the stat bonus is quatrupled.",
+        "id": "5.2010.71"
+    },
+    {
+        "name": "Pandora's Box 2.0.",
+        "description": "Contained chaos.",
+        "unlock": "Use the item 'Pandora's Box' while playing as the character 'Pandora'.",
+        "quality": "3",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Devil_Room, Curse_Room, Hell Game, Greed_Mode_Allowed.",
+        "type_item": "Active_Item_Single_Use.",
+        "effect": "On use, this item will do something different based on the character you're using it. If used as any tainted character, grants 1 cursed broken heart and if used while playing as any tarnished character, the player is instantlly killed. 1) Isaac: 1 item from a random item pool. 2) Magdalene: 2-5 random hearts and a 'Full Health' pill. 3) Cain: 1-3 lucky pennies and a random pill. 4) Judas: 1 'Damage Up' pill. 4.2) Dark Judas: 1-2 black hearts. 5) Blue Baby: 1-4 soul hearts. 6) Eve: 1 item from the 'Curse Room' item pool. 7) Sansom: 1 'XIV - Temperance' card and 1 red heart. 8) Azazel: 1 'Range Up' pill and a black heart. 9) Lazarus: The 'Suicide King' card. 9.2) Lazarus Risen: The '1-UP' item. 10) Eden: A random effect taken from a random character. 11) The Lost: An 'offensive' item. 12) Lilith: 1-2 items form the 'Baby Shop' item pool. 13) Keeper: 1 item from the 'Shop' item pool and 1-3 random coins. 14) Apollyon: 1 random active item. 15) The Forgotten/The Soul: 1 bone heart and a 1 soul heart. 16) Bethany: The 'Jar of Wisps' item. 17) Jacob/Esau: 1-2 items that the other brother has. 18) Tainted Isaac: The 'Void' or 'Abyss' item (50% for each). 19) Tainted Magdalege: Spawn 1 item that active on hit (random). 20) Tainted Cain: spawn 8-20 random pick-ups. 21) Tainted Judas: 1 item from the 'Devil Room' item pool. 22) Tainted Blue Baby: 2-3 random poop pick-ups. 23) Tainted Eve: 1 randomm health-related item. 24) Tainted Sansom: 1 damage-related item. 25) Tainted Azazel: 1 flight-related item. 26) Tainted Lazarus/Dead Tainted Lazarus: 1 item that the other version has. 27) Tainted Eden: 1 random effect from a  random tainted character. 28) Tainted Lost: 1 'defensive' item. 29) Tainted Lilith: 1-3 black hearts. 30) Tainted Keeper: 1 money-related item. 31) Tainted Apollyon: 1 item that have a unique locust (random). 32) Tainted Forgotten/Tainted Soul: 1 soul heart-related item. 33) Tainted Bethany: 1 battery-related item. 34) Tainted Jacob: The '9 volt' item. 35) Lucas: 1 'Anti-depressants' pill. 36) Tainted Lucas: 1 'Depression Up' pill. 37) Pandora: 1-3 corrupted pick-ups. 38) Tainted Pandora: 1-3 micro batteries. This item will cost 1 heart container on devil deals.",
+        "id": "5.2010.72"
+    },
+    {
+        "name": "Lucas' Birthright.",
+        "description": "Happiness Up!",
+        "unlock": "Defeat the boss '???' while playing as the character(s) 'Jacob & Esau'.",
+        "quality": "3",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Shop, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Will make so that all the effects that could lower Lucas’ happiness will be either fully negated or be halved. Also grants a permanent 1.2X happiness multiplier.",
+        "id": "5.100.619.35"
+    },
+    {
+        "name": "Tainted Lucas' Birthright.",
+        "description": "Self-love Up + Forever Crying...",
+        "unlock": "Defeat the boss '???' while playing as the character(s) 'Jacob & Esau'.",
+        "quality": "3",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Shop, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Will grant 1 non-draining red heart and will make all other kinds of hearts to not deplete (soul/black/bone/golden hearts will not deplete over time) with the exception of the red/rotten/eternal hearts. Another effect is that 'Happiness Fragments' will have an increased chance of +10% of dropping from enemies and increases the time that then will disappear to 3.5 seconds.",
+        "id": "5.100.619.36"
+    },
+    {
+        "name": "Tarnished Lucas' Birthright.",
+        "description": "Justice up + Duality up?",
+        "unlock": "Defeat the boss '???' while playing as the character(s) 'Jacob & Esau'.",
+        "quality": "3",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Shop, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "The Soul state of Tarnished Lucas has a 'Wooden Cross' trinket effect, making him have a single ‘Holy Mantle’ hit per floor (can stack up to 3). Entering and collecting an item from the angel room as the Soul don’t force a battle against an Angel miniboss. Forces a battle against 'Uriel' instead of 'Gabriel' if entering as the Body state. Will also make it possible for the Soul state of Tarnished Lucas to be able to collect 2 devil room items for free after the rest of the items disappear.",
+        "id": "5.100.619.37"
+    },
+    {
+        "name": "Pandora's Birthright.",
+        "description": "Controlled demon.",
+        "unlock": "Defeat the boss '???' while playing as the character(s) 'Jacob & Esau'.",
+        "quality": "3",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Shop, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Pandora no longer receives half broken hearts upon clearing rooms in demonic form. Additionally, normal enemies afflicted with the angriness effect will no longer gain the doubled speed and double damage buffs, but will take the 1.5X increased damage and retain the ability to fight between themselves. Also allows taking another corrupted pick-up while in the demonic form to go back into her human form, allowing her to transform whenever she wants to.",
+        "id": "5.100.619.38"
+    },
+    {
+        "name": "Tainted Pandora's Birthright.",
+        "description": "Irreparable damage + HP up?",
+        "unlock": "Defeat the boss '???' while playing as the character(s) 'Jacob & Esau'.",
+        "quality": "3",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Shop, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "Increases the maximum cap of broken hearts from 12 to 18 (don't increase health cap, just broken heart cap). Also, it instantly grants her 3 broken hearts upon picking up the Birthright. Another effect is that her human soul is weaker, meaning that the broken heart healing is extended from 3 to 5 rooms to heal 1 broken heart.",
+        "id": "5.100.619.39"
+    },
+    {
+        "name": "Tarnished Lucas' Birthright.",
+        "description": "True Symbiosis...",
+        "unlock": "Defeat the boss '???' while playing as the character(s) 'Jacob & Esau'.",
+        "quality": "3",
+        "transformation": "This item doesn't contribute to any transformations.",
+        "item_pools": "Shop, Greed_Mode_Allowed.",
+        "type_item": "Passive_Item.",
+        "effect": "When Tarnished Pandora cures her broken hearts to enter her human form, she retains 50% of her demonic damage multiplier. Additionally, she can safely hold up to 15 Broken Hearts before suffering a 'Demonic Shatter'. That does not increase her max health cap, just increases her max broken heart cap. For each cursed heart that Tarnished Pandora has, she receives a random +0.25X stat multiplier (can only affect damage, tears, range or luck at random).",
+        "id": "5.100.619.40"
+    }
+  ],
+
+  "Trinkets": [
+    {
+      "name": "Lucas' Heart",
+      "description": "The power of self-love.",
+      "effect": "If the player have less than 2 filled red heart containers or soul hearts, he will receive a option between the original room clear reward or an heart (like the 'Options?' item). The second pick-up option will always be an red/soul heart based on the health of the character.",
+      "golden_effect": "Effect is activated if the player has less than 3 red heart containers or soul hearts.",
+      "drop": "This trinket can randomly appear during a run.",
+      "unlock": "This trinket is unlocked by defeating the boss 'Mother' as the character 'Lucas'.",
+      "id": "5.2011.1"
+    },
+    {
+      "name": "Lucas' Tongue",
+      "description": "Claimed by the devil.",
+      "effect": "Makes the player able to collect 1 Devil_Room item for free, while the rest have their heart cost reduced in half. Soul heart deals will cost 2 soul hearts instead of 1. Items that require hits will always pay out in 1 hit. Ghost deals (playing The Lost/Tainted Lost, using 'My Soul' trinket, etc) will let you take 1 devi room item for free without making the other options disseapear.",
+      "golden_effect": "You can take 2 items for free instead of 1.",
+      "drop": "This trinket can randomly appear during a run.",
+      "unlock": "This trinket is unlocked by defeating the boss 'Mother' as the character 'Tarnished Lucas'.",
+      "id": "5.2011.2"
+    },
+    {
+      "name": "Silver Ankh",
+      "description": "Angelic probability?",
+      "effect": "While held, the angel deal probability will always be +10% more possible than the devil deal chance in any circunstances. Even if the player already made an deal with the devil, you will have 10% of the devil deal chance to get the angel deal.",
+      "golden_effect": "The angel deal chance is increase to +20%.",
+      "drop": "This trinket can randomly appear during a run.",
+      "unlock": "This trinket is unlocked by defeating the boss 'Mega Satan' as the character 'Tainted Pandora'.",
+      "id": "5.2011.3"
+    },
+    {
+      "name": "Leeching Halo",
+      "description": "Your corruption will grow stronger.",
+      "effect": "Whenever the player clears a room while having at least 1 broken heart, there is a 15% chance of spawn a random corrupted pick-up. The corrupted pick-up is not the room clear reward itself, bit instead is an option between the normal room clear reward and the corrupted pick-up (like the 'Options?'item).",
+      "golden_effect": "Chances of the corrupted pick-up to spawn are increased to 30%.",
+      "drop": "This trinket can randomly appear during a run.",
+      "unlock": "This trinket is unlocked by defeating the boss 'Mom's Heart/It Lives!' as the character 'Tarnished Pandora'.",
+      "id": "5.2011.4"
+    },
+    {
+      "name": "Corruption Shard",
+      "description": "Corruption on hit...?",
+      "effect": "Whenever the player takes damage from an enemy, there is a 10% chance to temporarily trigger a 'demonic state' for the current room. In this state, the player gains flight, a 1.5X damage multiplier, and homing tears for 20 seconds. However, if the room is cleared while this state is active, the player is penalized with a half broken heart and the demonic state immediatly ends.",
+      "golden_effect": "The chance to enter the demonic state are increased to 20%.",
+      "drop": "This trinket can randomly appear during a run.",
+      "unlock": "This trinket is unlocked by defeating the boss 'Mega Satan' as the character 'Pandora'.",
+      "id": "5.2011.5"
+    },
+    {
+      "name": "Messed up Penny",
+      "description": "Wealth of corruption?",
+      "effect": "Picking up an coin has a chance to heal a red heart, however, it also have a chance to give a half broken heart. This chance is doubled if the coin is a corrupted penny. Probabilities: 1) 2.5% heal chance from a penny for a 1% chance of half broken heart. 2) 5% heal chance from a nickel for a 2.5% chance of half broken heart. 3) 12.5% heal chance from a dime for a 5% chance of half broken heart.",
+      "golden_effect": "All positive probabities are doubled and the negative probabilities stay the same, but it will grant an full broken heart instead of an half broken heart.",
+      "drop": "This trinket can randomly appear during a run.",
+      "unlock": "This trinket is unlocked by defeating the boss 'Isaac' as the character 'Pandora'.",
+      "id": "5.2011.6"
+    },
+    {
+      "name": "Red Sea Canteen",
+      "description": "Keep your enemies close, but not to close.",
+      "effect": "Makes the player to have an 'aura' made of waves. The waves repels enemies once ever 2.5 seconds with a 2-tile range.",
+      "golden_effect": "Doubled range.",
+      "drop": "This trinket can randomly appear during a run.",
+      "unlock": "This trinket is unlocked by default.",
+      "id": "5.2011.7"
+    }
+  ],
+
+  "Pickups": [
+    {
+      "name": "Happiness Fragment",
+      "description": "Be happy just for a moment.",
+      "type": "Rune (normal).",
+      "reusable_item_charge": "'Clear Rune' item will gain 7 charges.",
+      "effect": "Make all enemies on the room to be affected by the 'happiness' effect.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'The Beast' while playing as the character 'Lucas'.",
+      "id": "5.2012.1"
+    },
+    {
+      "name": "XXII - The Angel",
+      "description": "May you be free from all corruption on the world.",
+      "type": "Tarot Card.",
+      "reusable_item_charge": "'Blank Card' item will gain 6 charges.",
+      "effect": "On use, the card will reverse any curses on the floor, granting it's blessing counter-part (example: 'Curse of the Lost' turns into 'Blessing of the Found'). Using this card with the 'Corruption' miniboss on the room will intantly kill him. Also insta-kill the bosses 'Mom', 'Mom's Heart' and 'It Lives' and insta-kills the player of used on the boss 'Satan' due to the singue-use of the 'The Bible' item it grants.",
+      "double_effect": "It will also grant an eternal heart and a single-use of the 'XIX - The Sun' card with the effects.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Satan' while playing as the character 'Lucas'.",
+      "id": "5.2012.2"
+    },
+    {
+      "name": "Damage Up",
+      "description": "None.",
+      "type": "Normal Pill.",
+      "reusable_item_charge": "'Placebo' item will gain 9 charges.",
+      "effect": "On use, will grant +0.15 damage up.",
+      "double_effect": "On use, will grant +0.30 damage to the player.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Mega satan' while playing as the character 'Lucas'.",
+      "id": "5.2012.3"
+    },
+    {
+      "name": "Anti-depressants",
+      "description": "None.",
+      "type": "Normal Pill.",
+      "reusable_item_charge": "'Placebo' item will gain 12 charges.",
+      "effect": "On use, will grant -0.25X tears multiplier down.",
+      "double_effect": "On use, will grant -0.50X tears multiplier.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Mega Satan' while playing as the character 'Lucas'.",
+      "id": "5.2012.4"
+    },
+    {
+      "name": "Soul of Lucas",
+      "description": "Spread the happiness.",
+      "type": "Rune (Soul Stone).",
+      "reusable_item_charge": "'Clear Rune' item will gain 7 charges.",
+      "effect": "On use, the player will have an 100% chance of shooting happiness tears for 1 minute. The effect lasts between rooms.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the 'Boss Rush' and the boss 'Hush' while playing as the character 'Tainted Lucas'.",
+      "id": "5.2012.5"
+    },
+    {
+      "name": "Damage Down",
+      "description": "None.",
+      "type": "Normal Pill.",
+      "reusable_item_charge": "'Placebo' item will gain 9 charges.",
+      "effect": "On use, will grant -0.15 damage down.",
+      "double_effect": "On use, will grant -0.30 damage to the player.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Mega Satan' while playing as the character 'Tainted Lucas'.",
+      "id": "5.2012.6"
+    },
+    {
+      "name": "Depression Up",
+      "description": "None.",
+      "type": "Normal Pill.",
+      "reusable_item_charge": "'Placebo' item will gain 12 charges.",
+      "effect": "On use, will grant +0.5X tears multiplier.",
+      "double_effect": "On use, will grant +0.75X tears multiplier.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Mega Satan' while playing as the character 'Tainted Lucas'.",
+      "id": "5.2012.7"
+    },
+    {
+      "name": "XXII - The Angel",
+      "description": "May you be consumed by all the evi on the world.",
+      "type": "Reverse Card.",
+      "reusable_item_charge": "'' item will gain # charges.",
+      "effect": "On use, will consume the pick-up and will make the player enter Tainted Lucas' crying 'Berserk!' state. Grants +1 damage, +1 tears, +2 luck and the 'Aquarius' item effect, but removes -1 range, -0.3 shot speed and -0.05 speed. After 45 seconds, the stat changes are removed, with an exception of an permanent +0.1 damage and tears. Grants a single-use of the 'Satanic Bible' item.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tainted Lucas'.",
+      "id": "5.2012.8"
+    },
+    {
+      "name": "Corrupted Key",
+      "description": "None.",
+      "type": "Corrupted pick-up.",
+      "reusable_item_charge": "None.",
+      "effect": "The effects of the corrupted key don't affect Keeper/Tainted Keeper, making it just an normal key to them. If unlocked, will have a 5% chance of replacing any type of key. On pick-up, one of these effects will happen: 1) Receive a key, but will take half a heart of damage that cannot decrease deal chance (80%). 2) Nothing will happen and no damage will be taken (20%).",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Mom's Heart/It Lives!' while playing as the character 'Tainted Lucas'.",
+      "id": "5.2012.9"
+    },
+    {
+      "name": "Corrupted Bomb",
+      "description": "None.",
+      "type": "Corrupted pick-up.",
+      "reusable_item_charge": "None.",
+      "effect": "The effects of the corrupted bomb don't affect Keeper/Tainted Keeper, making it just an normal bomb to them. If unlocked, will have a 5% chance of replacing any type of bomb. On pick-up, one of these effects will happen: 1) Receive a bomb  and take no damage (75%). 2) Be exploded by the bomb, and the explosion will decrease deal chance (25%).",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Mom's Heart/It Lives!' while playing as the character 'Tainted Lucas'.",
+      "id": "5.2012.10"
+    },
+    {
+      "name": "Corrupted Penny",
+      "description": "None.",
+      "type": "Corrupted pick-up.",
+      "reusable_item_charge": "None.",
+      "effect": "No effect on Keeper/Tainted Keeper, making it just an normal penny to them. If unlocked, will have a 5% chance of replacing any type of coin (with the expecption of golden pennies and lucky pennies). On pick-up, one of these effects will happen: 1) Will receive a penny without taking damage (20%). 2) Will receive a nickel, but takes half a heart of damage that cannot decrease deal chance (10%). 3) Will receive a dime, but will take a full heart of damage that cannot decrease deal chance (5%). 4) Will lose a nickel (5%). 5) No effect (60%).",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Mom's Heart/It Lives!' while playing as the character 'Tainted Lucas'.",
+      "id": "5.2012.11"
+    },
+    {
+      "name": "Corrupted Card",
+      "description": "...",
+      "type": "Corrupted pick-up.",
+      "reusable_item_charge": "'Blank Card' item will gain 2 charges.",
+      "effect": "If unlocked, will have a 5% chance of replacing any type of card (expection being reverse cards, playing cards, gathering cards, wild card and Holy Card). Has no effect, expect transforming the character 'Pandora' into hers demonic version.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Mom's Heart/It Lives!' while playing as the character 'Tainted Lucas'.",
+      "id": "5.2012.12"
+    },
+    {
+      "name": "Corrupted Pill",
+      "description": "None.",
+      "type": "Corrupted pick-up.",
+      "reusable_item_charge": "'Placebo' item will gain 3 charges.",
+      "effect": "No effect on Keeper/Tainted Keeper, transforming it into a normal pill on pick-up. Will transform the character 'Pandora' into her demonic form on use. If unlocked, will have a 5% chance of replacing any type of pill. On use, one of these effects will happens: 1) Will transform into a random negative pill (even if playing as Cain) (50%). 2) Will transform into a random bitter pill (50%).",
+      "double_effect": "Will use the horse pill version of the pill (if possible, but if isn't possible no extra effect is used).",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Mom's Heart/It Lives!' while playing as the character 'Tainted Lucas'.",
+      "id": "5.2012.13"
+    },
+    {
+      "name": "Corrupted Rune/Soul Stone/Essence Stone",
+      "description": "It have lost its glows...",
+      "type": "Corrupted pick-up.",
+      "reusable_item_charge": "'Placebo' item will gain 4 charges.",
+      "effect": "If unlocked, will have a 5% chance of replacing any type of rune, soul stone and/or essence stone (with the exception of 'Happiness Fragment' and 'Incarnation of Despair'). Will apply a random effect from a 'Rune Shard' pick-up (40%). Will apply the 'Blank Rune' effect (5%). Will Apply the 'Black Rune' effect (15%). No effect (40%).",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss '' while playing as the character ''.",
+      "id": "5.2012.14"
+    },
+    {
+      "name": "Essence of Lucas",
+      "description": "Undecided destiny.",
+      "type": "Rune (Essence Stone).",
+      "reusable_item_charge": "'Clear Rune' item will gain charges based on the effect used.",
+      "effect": "Grants an random rune, soul stone or essence stone effect.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the 'Boss Rush' and the boss 'Hush' as the character 'Tarnished Lucas'.",
+      "id": "5.2012.15"
+    },
+    {
+      "name": "Incarnation of Despair",
+      "description": "I require assistance!",
+      "type": "Rune (normal).",
+      "reusable_item_charge": "'Clear Rune' item will gain 4 charges.",
+      "effect": "On use, the player will receive a small all stat up. The stat ups are: +0.1 damage, tears, range and speed up. If the player leaves the room, the stats down are removed.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'The Beast' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.16"
+    },
+    {
+      "name": "Fragment of Envy.",
+      "description": "Want what they have.",
+      "type": "Rune (normal).",
+      "reusable_item_charge": "'Clear Rune' item will gain 3 charges.",
+      "effect":"Normal effect (90%): On use, will spawn 2 friendly Envy heads that will bounce around the room, dealing 7 contact damage to all enemies on the room, but the heads die when the room is cleared. Super effect (10%): On use, will spawn and 4 Super Envy heads will spawn, dealing 14 contact damage to all enemies on the room,  but the heads die when the room is cleared.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the miniboss 'Envy' or 'Super Envy' while playing as either the characters 'Lucas' or 'Tainted Lucas'.",
+      "id": "5.2012.17"
+    },
+    {
+      "name": "Fragment of Gluttony.",
+      "description": "Consume them.",
+      "type": "Rune (normal).",
+      "reusable_item_charge": "'Clear Rune' item will gain 5 charges.",
+      "effect": "Normal effect (90%): On use, the player shoots a Gluttony brimstone laser in the 4 cardinal directions. For each enemy kiled by the laser, the player heals half a red heart. The heal effect don't work on soul heart only characters. Super effect (10%): On use, the player shoots a Gluttony brimstone laser in the 4 diagonal directions. For each enemy kiled by the laser, the player heals a red heart. The heal effect works on soul heart only characters, heing half a soul heart per enemy killed by the laser. The player also get's 1 red heart fully healed on use.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the miniboss 'Gluttony' or 'Super Gluttony' while playing as either the characters 'Lucas' or 'Tainted Lucas'.",
+      "id": "5.2012.18"
+    },
+    {
+      "name": "Fragment of Greed.",
+      "description": "Pay to Kill.",
+      "type": "Rune (normal).",
+      "reusable_item_charge": "'Clear Rune' item will gain 3 charges.",
+      "effect": "Normal effect (90%): Will consume 5 pennies on use (can be used without any pennies). On use, the 'Midas Touch' item will affect all the enemies in the current room, turning them into golden statues for 5 seconds. Killing enemies while on their golden statue effect will make them drop 1-4 pennies, just like the 'Midas Touch' item. Super effect (10%): On use, consume 3 pennies, will drop 1-3 coins close to the player and the 'Midas Touch' item will affect all the enemies in the current room. All enemies in the room will turn into diamond statues for 10 seconds. Killing enemies while on their diamond statue effect will make them drop 3-6 random coins, being those either nickels, dimes, lucky pennies, sticky nickels, etc.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the miniboss 'Greed' or 'Super Greed' while playing as either the characters 'Lucas' or 'Tainted Lucas'.",
+      "id": "5.2012.19"
+    },
+    {
+      "name": "Fragment of Lust.",
+      "description": "Love is Key.",
+      "type": "Rune (normal).",
+      "reusable_item_charge": "'Clear Rune' item will gain 3 charges.",
+      "effect": "Normal effect (90%): Grants +0.5 speed for the current room and applies the 'charm' effect on all enemies on the room for 6 seconds. Super effect (10%): Makes the player's speed go up to 2 and he gains the 'My Little Unicorn' for 10 seconds. The speed bonus disseapear after leaving the room.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the miniboss 'Lust' or 'Super Lust' while playing as either the characters 'Lucas' or 'Tainted Lucas'.",
+      "id": "5.2012.20"
+    },
+    {
+      "name": "Fragment of Pride.",
+      "description": "Show Off.",
+      "type": "Rune (normal).",
+      "reusable_item_charge": "'Clear Rune' item will gain 7 charges.",
+      "effect": "Normal effect (90%): Spawn 4 troll bombs in an X-pattern around the player, and the troll bombs cannot damage the player. Super effect (10%): Summons lasers that activate in a '+' pattern that deals 20 damages per tick to all enemies that enter in contact with it. The laser stays active for 5.1 seconds.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the miniboss 'Pride' or 'Super Pride' while playing as either the characters 'Lucas' or 'Tainted Lucas'.",
+      "id": "5.2012.21"
+    },
+    {
+      "name": "Fragment of Wrath.",
+      "description": "Blow it all up!",
+      "type": "Rune (normal).",
+      "reusable_item_charge": "'Clear Rune' item will gain 6 charges.",
+      "effect": "Normal effect (90%): Spawn 3 lit bomb under the effect of homing, spectral tears and piercing. The bombs only blow up if they touch an enemy. Super effect (10%): Single use of the 'Mama Mega' item, but just for the current room.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the miniboss 'Wrath' or 'Super Wrath' while playing as either the characters 'Lucas' or 'Tainted Lucas'.",
+      "id": "5.2012.22"
+    },
+    {
+      "name": "Fragment of Sloth.",
+      "description": "Take it easy...",
+      "type": "Rune (normal).",
+      "reusable_item_charge": "'Clear Rune' item will gain 5 charges.",
+      "effect": "Normal effect (89%): Applies poison to all enemies in the room and significantly slows their movement speed and projectile speed for 10 seconds. Super effect (10%): Fires a ring of 8 tears affected by the item 'Ipecac' from the player current position. Ultra effect (1%): Makes the whole room to be flooded by a toxic green creep that deals 5 damage per tick for all types of enemies that stays above the creep.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the miniboss 'Sloth', 'Super Sloth' or 'Ultra Sloth' while playing as either the characters 'Lucas' or 'Tainted Lucas'.",
+      "id": "5.2012.23"
+    },
+    {
+      "name": "Fragment of Kindness.",
+      "description": "Share the love.",
+      "type": "Rune (normal).",
+      "reusable_item_charge": "'Clear Rune' item will gain 3 charges.",
+      "effect": "Normal effect (90%): Spawn 2 angelic heart-shaped wisps that block enemy shots, shoots homing tears and have 15 HP. Those wisps stay even after you leave the room. Super effect (10%): Spawn 4 angelic heart-shaped wisps that block enemy shots, shoots homing tears and have 15 HP. These wisps stay even after you leave the room. Also fully heals the player on use.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the miniboss 'Envy' or 'Super Envy' while playing as 'Tarnished Lucas'.",
+      "id": "5.2012.24"
+    },
+    {
+      "name": "Fragment of Temperance.",
+      "description": "Purify your soul.",
+      "type": "Rune (normal).",
+      "reusable_item_charge": "'Clear Rune' item will gain 8 charges.",
+      "effect": "Normal effect (90%): The player fires a piercing holy laser in the four cardinal directions, dealing 40 damage per tick, while also granting flight for the current room. Super effect (10%): Fires a wider holy laser in the 4 diagonal directions, makes any enemies killed by these specific beams have a 50% chance to drop half a soul heart and also grants flight for the entire floor.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the miniboss 'Gluttony' or 'Super Gluttony' while playing as 'Tarnished Lucas'.",
+      "id": "5.2012.25"
+    },
+    {
+      "name": "Fragment of Charity.",
+      "description": "Give and Receive.",
+      "type": "Rune (normal).",
+      "reusable_item_charge": "'Clear Rune' item will gain 8 charges.",
+      "effect": "Normal effect (90%): Creates a glowing holy aura around the player for the room. Any enemy that steps inside the aura is forcefully repulsed away and takes continuous burning damage. Super effect (10%): The repulsive aura is twice as large, and the player is granted a 'Holy Card' effect (one free instance of 'Holy Mantle') that lasts until the player gets hit.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the miniboss 'Greed' or 'Super Greed' while playing as 'Tarnished Lucas'.",
+      "id": "5.2012.26"
+    },
+    {
+      "name": "Fragment of Chastity.",
+      "description": "Keep your distance.",
+      "type": "Rune (normal).",
+      "reusable_item_charge": "'Clear Rune' item will gain 6 charges.",
+      "effect": "Normal effect (90%): Creates a glowing holy aura around the player for the room, and any enemy that steps inside the aura is forcefully repulsed away and takes continuousburning damage (1 damage per tick with a 5 second duration time). Super effect (10%): The repulsive aura is twice as large, and the player is granted a single-use of the 'Holy Mantle' item tht lasts until getting damage.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the miniboss 'Lust' or 'Super Lust' while playing as 'Tarnished Lucas'.",
+      "id": "5.2012.27"
+    },
+    {
+      "name": "Fragment of Humility.",
+      "description": "Bow your head.",
+      "type": "Rune (normal).",
+      "reusable_item_charge": "'Clear Rune' item will gain 9 charges.",
+      "effect": "Normal effect (90%): Calls down 4 pillars of light from the sky in a cross pattern around the player (similar to 'Crack the Sky' item), dealing damage to all enemies. Super effect (10%): Summons a continuous, moving grid of holy light beams that slowly sweep across the entire room.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the miniboss 'Pride' or 'Super Pride' while playing as 'Tarnished Lucas'.",
+      "id": "5.2012.28"
+    },
+    {
+      "name": "Fragment of Pacience.",
+      "description": "Wait for it...",
+      "type": "Rune (normal).",
+      "reusable_item_charge": "'Clear Rune' item will gain 7 charges.",
+      "effect": "Normal effect (90%): Drops 3 holy bombs (from the 'Holy Bombs' item) on random spots on the room. Super effect (10%): Spawns a stationary angel statue in the center of the room. Every time the player avoids taking damage for 3 seconds, the statue unleashes a room-wide burst of homing tears (from the 'Sacred Heart' item) to help clear the room, and after cleaning the room, the statue breakes and have a 1% chance of leaving an eternal heart or 5% chance of dropping a soul heart.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the miniboss 'Envy' or 'Super Envy' while playing as 'Tarnished Lucas'.",
+      "id": "5.2012.29"
+    },
+    {
+      "name": "Fragment of Diligence.",
+      "description": "Hard work pays out... eventualy.",
+      "type": "Rune (normal).",
+      "reusable_item_charge": "'Clear Rune' item will gain 8 charges.",
+      "effect": "Normal effect (89%): Purifies all enemies in the room, stripping them of any boss armor or invincibility frames from enemies for the duration of the room. Super effect (10%): Purifies all enemies and fires a ring of 8 glowing holy light tears outward. Ultra effect (1%): Time speeds up significantly for the player (giving him an fast-forward effect), while spawning a swarm of 10 persistent wisps and 10 blue flies, while also purifiring all enemies and granting +3.0 fire rate up and +0.75 speed up for the duration of the room.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the miniboss 'Sloth', 'Super Sloth' or 'Ultra Sloth' while playing as 'Tarnished Lucas'.",
+      "id": "5.2012.30"
+    },
+    {
+      "name": "Tears Out!",
+      "description": "Tears Up?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Drops the player's fire rate to the absolute minimum, but also make his tears to become massive, piercing and deals 3X the player's damage for the current room.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.31"
+    },
+    {
+      "name": "Tears In!",
+      "description": "Tears Down?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Makes the player not able to shoot for 5 seconds, but instead, he acts like an magnet, absorving enemies, projectiles and pick-ups in the room. For every enemy absorved, the player receives a +0.05 damage up, for every projectile absorved, he receives a +0.05 fire rate up and for each pick-up absorved, he receives a +0.05 speed up.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.32"
+    },
+    {
+      "name": "Slow Down...",
+      "description": "Speed Up?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "The player become incredibly slow, staying at 0.15 speed, but all enemies, hazards and projectiles in the room are 100% slower.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.33"
+    },
+    {
+      "name": "Speeed Trap!",
+      "description": "Speed Down?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "The player's speed stat is maxed out for the current room, but for every time the player stops, changes direction quickily or stay at less tham 1.0 speed, he drops an troll bomb.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.34"
+    },
+    {
+      "name": "Sniper Up Ahead!",
+      "description": "Range Up?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Makes the player to have infinite range aand to shoot a high damage piercing tear that bounces on walls, but also makes him able to shoot 1 tear. When the first tear is destroyed (by hitting an wall or obstacle), the player can shoot another tear.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.35"
+    },
+    {
+      "name": "Close Attack!",
+      "description": "Range Down.",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Drops the player's range dow to 0, but also visually turn the player into the 'The Forgotten' character, while also making the player to have The Forgotten' bone club melee attack.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.36"
+    },
+    {
+      "name": "Cursed Fortune.",
+      "description": "Luck Up?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Makes the player luck stat to go down to -10 for the duration of the whole floor, making almost all room clear rewards to be non-existing. However, for every time that the player clears a room, a chest (of any kind) and/or a beggar will spawn instead of the usual room clear rewards.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.37"
+    },
+    {
+      "name": "Blessed Misfortune.",
+      "description": "Luck Down?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Increases the player luck stat to +10 luck, but for the rest of the floor, all chests have a 50% chance of being spiked chests and any sort of slot machine have a high chance of exploding. The a machine explodes, it will work like an usual explosion, but it will also damages the player and decrease deal chance (if possible).",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.38"
+    },
+    {
+      "name": "Rotten Core!",
+      "description": "Health Up?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Converts all of the player's heart containers into rotten hearts. If used as an character that doesn't have any heart containers, it will spawn 1-6 blue flies and 3-5 blue spiders.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.39"
+    },
+    {
+      "name": "Bone Marrow!",
+      "description": "Health Down?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Removes a heart container, deals 2 instances of fake dmage to the player and grants 2 empty bone harts.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.40"
+    },
+    {
+      "name": "Flesh and Blood!",
+      "description": "Balls of Steel?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Instantly converts all of your soul and black hearts into fully healed red heart containers. If used wth a soul heart only character (or as The Lost/Tainted Lost), it will fake damage the character, but it will grant a +0.5 damage up for the floor. If used as the character 'Bethany', all of her soul charge are converted into red heart containers (2 soul charges are converted into a red heart container). For each red heart conatiner that he gains, Bethany will recieve a 'Yum Heart' wisp. Soul charges wil not be taken off if she alread have 12 red heart conatiners (the usual cap).",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.41"
+    },
+    {
+      "name": "Empty Shell!",
+      "description": "Full Health?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Makes all the player's heart container to be depleated to half an heart and all of his soul/black hearts are converted into blue flies and blue spiders. If use as an soul heart only character, all pf his health are converted into blue flies and blue spiders, but leaves him with a half soul heart. On use, also spawns a item from the boss room item pool.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.42"
+    },
+    {
+      "name": "Good Travel...",
+      "description": "Bad Trip?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "On use, grants 10 uses of the 'Wavy Cap' item (including the ters up), but for the rest of the floor, all enemies will have a 75% chance of being either confused or charmed.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.43"
+    },
+    {
+      "name": "Ugly Beetle!",
+      "description": "Pretty Fly?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Spawns a big, aggressive fly-lookg orbital that deals 100 contact damage to enemies. Slowly drift toward the player and hurt him if them stands still for more than 5 seconds. You can only have 3 of those beetle orbitals.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.44"
+    },
+    {
+      "name": "Implosive Constipation!",
+      "description": "Explosive Diahrrea?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Creates a 'Black Hole' item effect centered in the player, that sucks enemies, projectiles and pick-ups. All enemies are killed by the black hole before hitting the player, but.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.45"
+    },
+    {
+      "name": "Deja Vu!",
+      "description": "Amnesia?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Grants the 'Forget Me Now' item effect, reseting the whole floor, but the new generated floor will have the 'Curse of the Maze' and another random curse.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.46"
+    },
+    {
+      "name": "Lemonade Stand.",
+      "description": "Lemon Party?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "On use, spawns a massive puddle of dark yellow creep, that instead of hurting enemies, grants +2 fire rate and +1.5 damage to the player if he's on top of it.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.47"
+    },
+    {
+      "name": "They Found Me!",
+      "description": "I Found Pills?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "All of the player's cosmetic effects, but three random Capskulls' enemies spawn in the room. Killing the guerrabtees a random pill.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.48"
+    },
+    {
+      "name": "GAAAH!",
+      "description": "Vurp?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "On use, make the plaeyr to 'throw up' his active item, dropping him on th efloor as an item pedestal, but also grants the horse pill effct of the 'Horf!' pill and dmages the player by half a herat (will not derease deal chance and will not kill the player).",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.49"
+    },
+    {
+      "name": "One Makes you Flat!",
+      "description": "One Makes you Small?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Makes the player to become 2D (like Paper Mario), making him normal if seen by its front and back, but extremely flat by the sides, but any damage that comes front his face and back are doubled.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.50"
+    },
+    {
+      "name": "One Makes you Heavy!",
+      "description": "One Makes you Larger?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "The player's hitbox doesn't increase, put the becames so dense that he can walk over rocks and creates shockwaves when taking damage, but the effect lasts only for the current room.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.51"
+    },
+    {
+      "name": "Next-Gen Vision!",
+      "description": "Retro Vision?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "The screen gets an overly shiny, high-contrast bloom lighting filter for 30 seconds, but also (for the next 30 seconds), the player gains the 'Technology' item effect.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.52"
+    },
+    {
+      "name": "I'm Blind!",
+      "description": "I Can see Forever?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Forces the player to have 'Curse of the Blind' and 'Curse of Darkness' for the current floor, but also reveals everthing on the minimap, including secret rooms, super secret rooms, ultra secrett rooms, rocks with crawlspaces an tinted rocks.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.53"
+    },
+    {
+      "name": "Pest Control!",
+      "description": "Infested!?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Kills all of your familiars for the current floor and all of your blue flies and spiders (permanenty), but grants a +0.1 damage up for each familiar/blue fly/blue spider killed. The damage up only lasts for the current floor. Lilith's starting Incubus are immune to this effect.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.54"
+    },
+    {
+      "name": "Infestation Origin!",
+      "description": "Infested??",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Turns every enemy in the current room into an inactive egg with 2/3 of the original enemy's HP. If you don't destroy the eggs fast enough, they hatch into a random selected champion variant of the same enemy, but if the enemy does not have an champion variant, they will suffer an reversed 'D10' item effect, making them go into a superior version of themselfes.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.55"
+    },
+    {
+      "name": "Repellent!",
+      "description": "Pheromones?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Instead of ebing charmed, enemies close to the player are granted the fear effect for 30 seconds.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.56"
+    },
+    {
+      "name": "Everthing is Right!",
+      "description": "Something's Wrong?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Makes all the enemies in the room to be affected by either the 'happiness', 'sadness' or 'angriness' effect for the duration of the room.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.57"
+    },
+    {
+      "name": "Feels like I'm needing on broken glass...",
+      "description": "Feels like I'm walking on sunshine?.",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "The player.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.58"
+    },
+    {
+      "name": "Hyperactivity!",
+      "description": "Paralysis?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "The player literally cannot stop moving, so if you let go of the movement keys, your character keeps running in the last direction faced, dealing small contact damage, being 2.5 damage per tick. The player still takes damage from contact damage.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.59"
+    },
+    {
+      "name": "Rehab!",
+      "description": "Addicted?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "For the current room, makes the player are immune to all hazards, like spikes, red poops, curse room doors and sacrifice room spikes.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.60"
+    },
+    {
+      "name": "Anhored!",
+      "description": "Telepills?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "The doors locks and the player is prevented from getting out of the current room under any circumstances. However, upon clearing the room, the room clear reward is doubled. If used on a cleared room, it will use the 'D7' item and then lock the player and if used on a boss room, it spawns another boss (like the 'Vanishin Twin' item). If used on a room that was already cleaned twice, it will not work.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.61"
+    },
+    {
+      "name": "Spit!",
+      "description": "Gulp?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Forces the player to 'throw up' one of his passive items at random.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.62"
+    },
+    {
+      "name": "Imodium!",
+      "description": "X-Lax?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "The player is petrified into a stone statue for 3 seconds and while petrified, he is completely invincible and a fart shockwave damages the whole room. The damage is 10 damage per shockwave, an the shockwave appears once per seconds, being 3 shockwaves in total. After the third shockwave, all enemies in the room are affected by poison for 5 seconds.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.63"
+    },
+    {
+      "name": "I M A Barbarian.",
+      "description": "R U A Wizard?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Grants 15 seconds of the 'Berserk!' item effect.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.64"
+    },
+    {
+      "name": "Midlife Crisis",
+      "description": "Puberty?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Makes the player to have a small gray beard on use and using 3 of those pills grant the 'Family Man' transformation.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.65"
+    },
+    {
+      "name": "Transfusion!",
+      "description": "Hematemesis?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Drains half of the player heart containers and turns them into soul hearts. If used with  soul heart only characters, half of your totl HP turn into bone hearts.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.66"
+    },
+    {
+      "name": "Null",
+      "description": "Null.",
+      "type": "Null.",
+      "reusable_item_charge": "Null.",
+      "effect": "Null.",
+      "double_effect": "Null.",
+      "unlock": "Null.",
+      "id": "5.2012.67"
+    },
+    {
+      "name": "Control Group",
+      "description": ".",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": ".",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.68"
+    },
+    {
+      "name": "Enemies Forever!",
+      "description": "Friends 'Till the End?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Spawn 1 charmed boss that fights with the player, but after 30 seconds, the charm wears off, making the playe forced to fight against that boss.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.69"
+    },
+    {
+      "name": "Inhale!",
+      "description": "Horf?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Instead of shooting an 'Ipecac' like tear, the player sucks in all enemies and loose pickups in a cone in front of him for 5 seconds. Enemies pulled into the player takes 100 damage per seconds and are turned into friendly blue flies if killed this way and pick-ups are transformed into blue spiders if consumed.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.70"
+    },
+    {
+      "name": "Insomnia!",
+      "description": "I'm Drowsy?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "The effect of the 'I'm Excited!!!' pill are executed for the duration of the room, and if the player get hit while the effect is on, he is granted -1 damage and -0.5 tears for the floor, but, if the player clears the room without getting hit, he is granted +1 damage and +0.5 tears for the rest of the floor.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.71"
+    },
+    {
+      "name": "Coma!",
+      "description": "I'm Excited?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "The ffect of the 'I'm Drowsy' pill affects the whole floor, but the player receives -0.5 tears, -0.4 shot speed and -0.3 speed.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.72"
+    },
+    {
+      "name": "Shattered",
+      "description": "Percs?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "The player takes double damage for the floor, but all enemies and bosses spawns with 30% less HP. I the player has the 'The Wafer' item, the double dmage effect is nullified.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'The Beast' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.73"
+    },
+    {
+      "name": "Constipation!",
+      "description": "Re-Lax?.",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "The player cannot spawn/place poops, bombs or creep of any kind for the rest of the floor, nullifying items like 'No. 2' or 'Anarchist Cookbook', but in exchange, he gains +1 fire rate for the entire floor.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.74"
+    },
+    {
+      "name": "!!! (Exclamation Marks!)",
+      "description": "Question Marks?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Forces the next floor to have the 'Curse of the Labyrinth' (if possible). Grants the 'Duality' item effct, making both the angel and the devil deal to appear (this effect is grante even if the player has already have made an deal with the devil).",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.75"
+    },
+    {
+      "name": "Chronic Fatigue!",
+      "description": "48 Hour Enegy?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Instantly drains down your active items to negative charges (red charges). For every 3 positive charges (either overcharges/yellow charges or normal charges/green charges), a random battery appears. There is a 80% chance to be a micro-batterry, 19% to be an lil' battery and 1% chance to be an mega battery.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.76"
+    },
+    {
+      "name": "Deep Breath!",
+      "description": "Bad Gas?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Instead of releasing a poison cloud, the player aggressively inhales (and gets the 'Jupiter' cosmetic). For the next 10 seconds, he gains + 2 fire rate up and a 1.4X damage multiplier, but his movement speed drops to 0.2.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.77"
+    },
+    {
+      "name": "Hearts are Pennies!",
+      "description": "Bombs are Key?",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Swaps the number of heart container and coins that the player have (for example, if you have 15 pennies and 3 heart containers, you suddenly have 3 coins and '15' heart containers), bit if the trade exceeds the 12-heart limit, the extra 'health' drops on the floor as random coins. The trade can remove all of your heart conatiners, but it will grant a soul heart if needed for the player to not die due to lack of health. This pill will also heal 1/4 of the player's red hearts. If used with a soul heart only character, it will grant/remove soul hearts like red heart containers. If used on coin containers characters, a single lucky penny is dropped.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.78"
+    },
+    {
+      "name": "Pony Pill",
+      "description": "Horse Pill?.",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Instead of a double-effect pill effect, this is a smaller than usual pill. It grants a permanent but incredibly tiny stat boost (+0.1 damage, +0.1 tears, +0.05 speed, +0.1 range, +0.05 shot speed or +0.5 luck). Taking a pony pill instantly uses it without playing the thumb up animation and/or pausing the player's shooting, meaning you can take it seamlessly mid-combat.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.79"
+    },
+    {
+      "name": "Silver Pill",
+      "description": "Golden Pill?.",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Acts exactally like the golden pill, but grants bitter pills effects intead of normal pills effects.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.80"
+    },
+    {
+      "name": "Bronze Pill",
+      "description": "Pill remover.",
+      "type": "Bitter Pill.",
+      "reusable_item_charge": "'Placebo' item will be used once, then gets removed from the player's inventory.",
+      "effect": "Permanently removes one random standard pill from the current run's rotation and will grant the effect of the removed pill for an last time before removeing that effect completely. In exchange for the probable loss, it guarantees a small flat all-stats up (+0.5 damage, +0.25 fire rate, +0.1 speed, +0.25 range, +0.1 shot speed and +1 luck).",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tarnished Lucas'.",
+      "id": "5.2012.81"
+    },
+    {
+      "name": "XXIII - The Possessed",
+      "description": "May you be possessed by the good spirits and be lead on the good way.",
+      "type": "Tarot Card.",
+      "reusable_item_charge": "'Blank Card' item will gain 4 charges.",
+      "effect": "Grants 1 temporary heart container (even if playing as soul heart only characters) and grants +0.05 damage per heart container, but the effect only lasts for the room.",
+      "double_effect": "Grants 2 heart conatiner and +0.1 damage per heart container.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Satan' while playing as the character 'Pandora'.",
+      "id": "5.2012.82"
+    },
+    {
+      "name": "XXIII - The Possessed?",
+      "description": "May you be possessed by the bad spirits and be their leader to hell.",
+      "type": "Reverse Card.",
+      "reusable_item_charge": "'Blank Card' item will gain 4 charges.",
+      "effect": "On use, this card will remove all of their red/soul heart containers, will grant you 11 broken hearts and half soul heart. For the room, for every broken heart that you have, the player will recieve +0.10 damage and tears multiplier up.",
+      "double_effect": "Will grant +0.20 multiplier per broken heart.",
+      "unlock": "This pick-up is unlocked by defeating the boss 'Ultra Greedier' while playing as the character 'Tainted Pandora'.",
+      "id": "5.2012.83"
+    },
+    {
+      "name": "Soul of Pandora",
+      "description": "Controlled Corruption.",
+      "type": "Rune (Soul Stone).",
+      "reusable_item_charge": "'Clear Rune' item will gain 8 charges.",
+      "effect": "On use, grants the player 3 temporary broken hearts that will vanish at the start of the next floor. While the temporary broken hearts are active, the player's tears become piercing dark scythes and they gain a 1.25X damage multiplier.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the 'Boss Rush' and the boss 'Hush' while playing as the character 'Tainted Pandora'.",
+      "id": "5.2012.84"
+    },
+    {
+      "name": "Essence of Pandora",
+      "description": "Purge the Corrruption.",
+      "type": "Rune (Essence Stone).",
+      "reusable_item_charge": "'Clear Rune' item will gain 8 charges.",
+      "effect": "On use, grants 3 temporary broken hearts, flight, a 1.5X damage multiplier, and the angriness tear effect. If you clear the room without taking any damage, the temporary broken hearts are removed, and you gain a permanent +0.15 damage and +0.06 tears up, but if you take damage while this effect is active, the 3 temporary broken hearts turn into permanent broken hearts and you lose the chance to get the permanent stat upgrades.",
+      "double_effect": "None.",
+      "unlock": "This pick-up is unlocked by defeating the 'Boss Rush' and the boss 'Hush' while playing as the character 'Tarnished Pandora'.",
+      "id": "5.2012.85"
+    },
+    {
+      "name": "XXIV - The Unreadable",
+      "description": "Data_Override.",
+      "type": "Tarot Card.",
+      "reusable_item_charge": "'Blank Card' item will gain 3 charges.",
+      "effect": "On use, have a 50% chance of rerroling any item pedestals into the secret room item poll, but there's also a 50% chnce of transforming the item into a glitched item. Transforms all pick-ups into their corrupted variants.",
+      "double_effect": "The chance of rerroling into glithced items is now 25% and rerroling into a secret room item is 75%, and only half os the pick-ups in the room are transformed into their corrupted variant.",
+      "unlock": "This pick-up is unlocked by using a 'corrupted card' while playing as the character 'Eden'.",
+      "id": "5.2012.86"
+    },
+    {
+      "name": "XXIV - The Unreadable?",
+      "description": "Data_Recovery.",
+      "type": "Reverse Card.",
+      "reusable_item_charge": "'Blank Card' item will gain 5 charges.",
+      "effect": "On use, removes any curse from the floor (except Curse of the Labyrinth) and converts corrupted pick-ups into their norml counterparts.",
+      "double_effect": "All curses are turned into their blessing counterpart an all pick-ups are tuned into their golden/higher value conterpart.",
+      "unlock": "This pick-up is unlocked by using a 'corrupted card' while playing as the character 'Tainted Eden'.",
+      "id": "5.2012.87"
+    }
+  ],
+
+    "Blessings": [
+    {
+      "name": "Blessing of the Found.",
+      "effect": "When this blessing appears on yout floor, it will grant a stronger 'The Mind' item effect for the current floor, not only only showing the whole minimap, but it will also show (and open the way into) the secret and super secret room for the floor. It will also show where the ultra secret room is.",
+      "curse": "Curse of the Lost.",
+      "unlock": "This blessing is unlocked by defeating the boss 'Mom's Heart/It Lives' as the character 'Lucas'.",
+      "id": "5.2013.1"
+    },
+    {
+      "name": "Blessing of Sighted.",
+      "effect": "When this blessing appears on yout floor, it will grant the 'Damocles' item effect for the entire floor (but without the death issue), making all item pedestals doubled. It will also force all blind items to be shown, even if it is on an alternative path, such as 'Drowpour', 'Dross', 'The Mines', etc.",
+      "curse": "Curse of teh Blind.",
+      "unlock": "This blessing is unlocked by defeating the boss 'Mom's Heart/It Lives' as the character 'Lucas'.",
+      "id": "5.2013.2"
+    },
+    {
+      "name": "Blessing of Known.",
+      "effect": "When this blessing appears on yout floor, it  will grant the 'Spider Mod' item effect, making all enemies on the floor to have a health bar and shot number based on the player's damage.",
+      "curse": "Curse of the Unknown.",
+      "unlock": "This blessing is unlocked by defeating the boss 'Mom's Heart/It Lives' as the character 'Lucas'.",
+      "id": "5.2013.3"
+    },
+    {
+      "name": "Blessing of Light.",
+      "effect": "When this blessing appears on yout floor, it will grant a stronger 'Monstrance' and 'The Soul' item effect, making the player to have a big white aura around him that deals damage depending of how close the enemy are from the center of the aura (the player) and will make so that all projectiles get strongly repelled away from the player.",
+      "curse": "Curse of Darkness.",
+      "unlock": "This blessing is unlocked by defeating the boss 'Mom's Heart/It Lives' as the character 'Lucas'.",
+      "id": "5.2013.4"
+    },
+    {
+      "name": "Blessing of Straighness.",
+      "effect": "When this blessing appears on yout floor, it  will make sure that all the special rooms (except secret and super secret rooms) have a path that connects them with the starting room on the minimap , but if an secret room makes the path shorter in any way, it is revealed in the minimap as well.",
+      "curse": "Curse of the Maze.",
+      "unlock": "This blessing is unlocked by defeating the boss 'Mom's Heart/It Lives' as the character 'Lucas'.",
+      "id": "5.2013.5"
+    },
+    {
+      "name": "Blessing of the Gnome.",
+      "effect": "When this blessing appears on yout floor, it will make the floor smaller than usual. Will follow the exact rules of the 'Curse of the Labyrinth', but can be applied into any floor (not only the first floor of a chapter, meaning it can be applied into 'Basement I' and/or 'Basement II', as an example).",
+      "curse": "Curse of the Labyrinth.",
+      "unlock": "This blessing is unlocked by defeating the boss 'Mom's Heart/It Lives' as the character 'Lucas'.",
+      "id": "5.2013.6"
+    },
+    {
+      "name": "Blessing of Slowness.",
+      "effect": "When this blessing appears on yout floor, it will grant a stronger 'Stop watch' item effect, making all enemies 50% slower in all possible ways.",
+      "curse": "Curse of Swiftness.",
+      "unlock": "This blessing is unlocked by defeating the 'Boss Rush' as the character 'Lucas'.",
+      "id": "5.2013.7"
+    },
+    {
+      "name": "Blessing of the Losers.",
+      "effect": "When this blessing appears on yout floor, it will make at least 1 enemy per room will be affected by weakness, making them slower and taking double damage and will activate the 'Strength?' card on the boss room. Also prevents enemies and bosses from being champions.",
+      "curse": "Curse of the Champions.",
+      "unlock": "This blessing is unlocked by defeating the 'Boss Rush' as the character 'Lucas'.",
+      "id": "5.2013.8"
+    },
+    {
+      "name": "Blessing of Fortune.",
+      "effect": "When this blessing appears on yout floor, it will make all items to be from quality 2 or above. Rerroling any items will make the rerroled to be able to be from any quality except quality 0. Will also make all pick-ups to have a 20% chance to be from their doubled form.",
+      "curse": "Curse of Misfortune.",
+      "unlock": "This blessing is unlocked by defeating the 'Boss Rush' as the character 'Lucas'.",
+      "id": "5.2013.9"
+    },
+    {
+      "name": "Blessing of Robustness.",
+      "effect": "When this blessing appears on yout floor, it will grant the 'The Wafer', 'Holy Card' (one-use of Holy Mantle) and 'Placenta' (only the regeneration effect, no extra health) item effects for the current floor.",
+      "curse": "Curse of Fragility.",
+      "unlock": "This blessing is unlocked by defeating the 'Boss Rush' as the character 'Lucas'.",
+      "id": "5.2013.10"
+    },
+    {
+      "name": "Blessing of Abundance.",
+      "effect": "When this blessing appears on yout floor, it will make all pick-ups to be on their double form and will make 2 of shop items to be half priced.",
+      "curse": "Curse of Scarcity.",
+      "unlock": "This blessing is unlocked by defeating the 'Boss Rush' as the character 'Lucas'.",
+      "id": "5.2013.11"
+    },
+    {
+      "name": "Blessing of Generosity.",
+      "effect": "When this blessing appears on yout floor, it will make all enemies have a 10% chance of dropping the pick-up you have the least of..",
+      "curse": "Curse of the Greedy.",
+      "unlock": "This blessing is unlocked by defeating the 'Boss Rush' as the character 'Lucas'.",
+      "id": "5.2013.12"
+    }
+  ],
+
+  "Curses": [
+    {
+      "name": "Curse of Curse of Swiftness.",
+      "effect": "When this curse appears on yout floor, it will make all enemies are 25% faster in animations, speed, tear shooting, etc",
+      "blessing": "Blessing of Slowness.",
+      "unlock": "This curse is unlocked by defeating the 'Boss Rush' as the character 'Lucas'.",
+      "id": "5.2014.1"
+    },
+    {
+      "name": "Curse of the Champions.",
+      "effect": "When this curse appears on yout floor, it will force at least 1 enemy per room to be a Champion and the boss of the floor will also be a champion (if possible).",
+      "blessing": "Blessing of the Losers.",
+      "unlock": "This curse is unlocked by defeating the 'Boss Rush' as the character 'Lucas'.",
+      "id": "5.2014.2"
+    },
+    {
+      "name": "Curse of Misfortune.",
+      "effect": "When this curse appears on yout floor, it  will force all items to be from quality 0 or 1. Rerroling any item will make the rerolled item to be able to be from any quality except quality 4.",
+      "blessing": "Blessing of Fortune.",
+      "unlock": "This curse is unlocked by defeating the 'Boss Rush' as the character 'Lucas'.",
+      "id": "5.2014.3"
+    },
+    {
+      "name": "Curse of Fragility.",
+      "effect": "When this curse appears on yout floor, it will make the player take double damage on every unexplored room. Leaving and re-entering the room will make sure that you take the normal amount of damage you should take.",
+      "blessing": "Blessing of Robustness.",
+      "unlock": "This curse is unlocked by defeating the 'Boss Rush' as the character 'Lucas'.",
+      "id": "5.2014.4"
+    },
+    {
+      "name": "Curse of Scarcity.",
+      "effect": "When this curse appears on yout floor, it will make so that using bombs or keys will deplete double the amount they normally would, making you use 2 keys to open a shop and use 2 bombs to place 1 bomb. If you have only 1 key or 1 bomb, you can still unlock things or place bombs like usual.",
+      "blessing": "Blessing of Abundance.",
+      "unlock": "This curse is unlocked by defeating the 'Boss Rush' as the character 'Lucas'.",
+      "id": "5.2014.5"
+    },
+    {
+      "name": "Curse of the Greedy.",
+      "effect": "When this curse appears on yout floor, it will make all enemies that you get hit from will take pennies out of your inventory (just like the 'Greed' and 'Super Greed' minibosses, but less penny loss per hit). If you don't have any more pennies, you will start losing pick-ups (bombs and keys). If you don't have any pick-ups, you will receive double damage from enemies.",
+      "blessing": "Blessing of Generosity.",
+      "unlock": "This curse is unlocked by defeating the 'Boss Rush' as the character 'Lucas'.",
+      "id": "5.2014.6"
+    }
+  ],
+
+  "Characters": [
+    {
+      "name": "Lucas.",
+      "nickname": "The Joyful.",
+      "description": "Euphoria over tears. Sadness is temporary, but inevitable.",
+      "starting_stats": "2 red heart containers, 1 eternal heart, 3.50 damage, 1X damage multiplier, 2.80 happiness, 1.10 shot speed, 6 range, 1 speed and 0.50 luck.",
+      "starting_stuff": "1 random pill/card/rune/soul stone and the 'Positive Mindset' item on the pocket-active item slot.",
+      "mechanic": "Lucas' mechanic is all around his 'euphoria' stat, that replaces the tears stat. Lucas will have a 10% chance of shooting 'happy tears', that will affect enemies with the 'happiness' effec (search for 'Happiness' for more info). During the run, certain actions will make Lucas' euphoria stat to go up and/or down, being those actions: killing an happy enemy will decrease the euphoria stat to -0.1 per happy enemy killed, finding a quality 3/4 item increases the euphoria stat by +0.1, taking damage from non-self damage sources will decrease the happiness stat by -0.05, entering the devil deal decreases -0.5, collecting a devil item will decrease happiness by -0.5 but increase damage by +1 per devil item, entering the angel room increases happiness by +0.1, killing either Uriel or Gabriel mini-bosses via blowing up the angel statue will decrease the happiness by -0.01, killing the 'Satan', 'The Lamb' and 'Mega Satan' bosses increases happiness by +0.25 per boss kill, collecting an eternal heart increases happiness in +0.05, etc (W.I.P.). Lucas, just like Bethany, will have their first deal be an angel deal instead of a devil deal. The way that the 'Positive Mindset' item would work on Lucas is the higher the happiness stat, the better the effect of the item is (instead of the usual 'the lowest te tear stat is, the better the effect'). If Lucas's happiness gets below 1.50, he will enter a crying 'Berserk!' state, where his happiness turn back into the normal tears stat, he will drop a blue creep on the ground (like the 'Aquarius' item), his speed, range and shot speed will be decreased by 0.5, but his damage is increased by +2.5, he will also be immune to damage as long as he is shooting tears. After 30 seconds, the item 'Positive Mindset' will get removed from Lucas' pocket-active item and he will come back to normal. On the next floor, the item will be grated to Lucas again on his pocket-active item. When he collects a quality 3/4, he screams from the top of his lungs out of pure joy and happiness, using the 'Larynx' item (with maximum charges) on the current room.",
+      "hints": "The best way to play as Lucas is to prioritize angel deals over devil deals, try not to kill happy enemies and be always happy with your items. Lucas' birthright is not necessary, but is recomended for a better run, search for 'Lucas' Birthright' for more info.",
+      "unlock": "This character is unlocked by killing 3 bosses withoout taking any damage (don't need to be consecutive).",
+      "id": "1"
+    },
+    {
+      "name": "Tainted Lucas.",
+      "nickname": "The Melancholic.",
+      "description": "Constant problems. His heart will bleed while time fades away.",
+      "starting_stats": "2 red heart containers, 1 soul heart, 1 black heart, 3.50 damage, 0.70X damage multiplier, 3 tears, 1.5X tears multiplier, 0.90 shot speed, 5.50 range and -0.50 luck.",
+      "starting_stuff": "1 'Happiness Fragment', the 'Lucas' Heart' trinket and the 'Problematic Mindset' item on the pocket-active item slot.",
+      "mechanic": "Tainted Lucas' main mechanic is how his pocket-active item interacts with his multipliers and how this health works. If the player uses the pocket-active item, Tainted Lucas' damage multiplier will be reverted back to 1X, but his tears multipliers will also be reverted bck into 1X. Another effect of Tainted Lucas' pocket-active item is, when used, it creates an copy of every enemy in the room, but the enemy copy will be affected with the 'sadness' effect, that is also the effect that Tainted Lucas' tears will have a 10% chance of being affected with. Another effect of Tainted Lucas is, if his tears stat reach the tear cap (usually 5), he will enter a crying state, making him receive a damage multiplier of 1.5X and will drop blue creep on the floor (like the 'Aquarius' Item), but his shot speed will go down to -0.5 shot speed, his speed will go down to -0.1 and his range will go down to -0.75, and he will only get back to normal if his tears are lower than the tear cap. Another thing is, like Tainted Magdalene, Tainted Lucas will have draining red hearts without red creep while the hearts are draining, but instead of having 2 non-draining red hearts, all of his red health will be draining hearts (including soul/black/eternal/boné/rotten hearts), meaning that if you take long enough, you will die due to lack of health. Another utility of the 'Problematic Mindset' is that every sad enemy will have a 25% chance to drop a 'Happiness Fragment', but if the 'Happiness Fragment' is not collected in 2.5 seconds, it will disseapear. The 'Happiness Fragment' will work as usual with Tainted Lucas, but it will also grant a permanent +0.1 damage up and prevent his hearts from draining for the duration of the room.",
+      "hints": "The best way to play as Tainted Lucas is to NEVER drop your trinket, because the trinket is the only way that you are guaranteed to have consistent health. Another good strategy is to use the 'Happiness Fragments' during long boss fights, so that you don't have to worry about Tainted Lucas' draining health. Tainted Lucas' birthright is necessary for a better and easier run, search for 'Tainted Lucas' Birthright' for more info.",
+      "unlock": "This character is unlocked by going into the 'Home' floor while playing as the character 'Lucas' and using any sort of 'Red Key' item effect to unlock the hidden closet.",
+      "id": "2"
+    },
+    {
+      "name": "Tarnished Lucas.",
+      "nickname": "The Undecided.",
+      "description": "Eternally indecisive. Loved by the devil - hated by the angels.",
+      "starting_stats": "1 red heart container, 2 black hearts, 4 damage, 1.10X damage multiplier, 2.70 tears, 0.70X tears multiplier, 0.75 shot speed, 5 range, 1.01 speed and -0.5 luck.",
+      "starting_stuff": "The 'Uncertainty' item on the pocket-active item slot, the 'Duality' and 'Goat Head' items and the 'Lucas' Tongue' and the 'Number Magnet' trinkets (Lucas' Tongue trinket will be gulped).",
+      "mechanic": "Tarnished Lucas will fully depend on the 'Uncertainty' item, because every time that he uses the item, he will be transformed into either on his Soul state (no health, no mantle, but have flight, spectral tears and a 1.20X tears multiplier, but his damage multiplier goes down to 0.80X) and his Body state (have health, no flight and no spectral tears, but keep the damage multiplier up and tears multiplier down). Tarnished Lucas cannot have any items that will grant him flight or spectral tears (or any items that could provide any kind of Holy Mantle), making all of those items replaced by the 'incarnation of despair' pick-up. The 'incarnation of despair' pick-up works differently on Tarnished Lucas, because the all stats up that the pick up provide is permanent only for the Soul state, meaning if you use the 'incarnation of despair' as the Soul state of Tarnished Lucas, you will receive a small all stats up, but when changing to the Body state, the stats will disappear. If you use the 'incarnation of despair' while as the Body state, you will receive a small individual stat up instead of a full all stats up. If the Body version of Tarnished Lucas takes any damage (even self sacrifice damage, such as curse room doors or sacrificial room spikes), their health will start depleting (exactly like Tainted Lucas' health mechanic), and it will only stop depleting if you either pick-up 1 soul/black heart or if you switch to the Soul state. Getting hit as the Body will also make your 'Uncertainty' item to be replaced by the 'Acceptance' item, forcing you to stay in the Soul mode for the time that it takes for you to charge it back up. After going to the next floor, you will receive the 'Uncertainty' item back into your pocket-active item slot, even if it was uncharged on the previous floor. Deals works differently as Tarnished Lucas, because if he enters a Devil Deal while as the Soul, he will be able to get one of the items for free, while all the other items disappear (like The Lost/Tainted Lost). If he enters a devil deal while as the Body, he will be able to get one item for free, but the rest will be half priced (due to the 'Lucas' Tongle' trinket). If he enters an angel room as the Soul state, he will be able to collect an angel room item like usual, but he will be forced to fight the 'Uriel' angel miniboss after picking up the item. If he enters while as the Body, he will be forced to fight the 'Gabriel' angel before being able to pick up the item. Neither of those forced angels will drop either the 'Key Piece 1' or 'Key Piece 2' items, making the player forced to bomb the angel statue and re-fight an angel like usual for the key pieces. The 'Uncertainty' item has 4 charges instead of 1 while playing as Tarnished Lucas.",
+      "hints": "The best way to play as Tarnished Lucas is to try to go devil deals, and only go angels if you want the extra challenge. Lucas' birthright is necessary for a better run, search for 'Tarnished Lucas' Birthright' for more info.",
+      "unlock": "Wait in the starting room without pressing anything while playing as Tainted Lucas. After your demise due to lack of health, defeat the boss and grab your destiny. Try to be saved by the angels, just to get welcomed by the devil.",
+      "id": "3"
+    },
+    {
+      "name": "Pandora.",
+      "nickname": "The spreader of corruption.",
+      "description": "Corruption strengthens your inner demon.",
+      "starting_stats": "2 red heart containers, 1 black heart, 3 damage, 0.80X damage multiplier, 2.80 tears, 1 shot speed, 5.5 range, 1.25 speed and 1 luck (when on demon form, have the same stats, except: 1.5X damage multiplier, -0.20 shot speed, +1.5 range, -0.35 speed and -2 luck).",
+      "starting_stuff": "The 'Opened Box' item on the pocket-active item slot and 1 corrupted penny spawned close to the player when starting a run.",
+      "mechanic": "Pandora will have 2 main forms: her human form and her demonic form, that will swap between themselves. Both forms will share the same health, items, mechanics, stats and inventory, and Pandora does not transform using a button, an item or a room-timer. Instead, Pandora transforms into her demonic form instantly whenever she collects any kind of corrupted pick-up (but when collecting an corrupted card/pill/rune/soul stone, it only triggers her demonic form when she uses the corrupted pick-up). Pandora is immune to all kinds of damage that the corrupted pick-ups would deal to her and all pick-ups will have a increased +20% chance of being corrupted while playing as her. In her juman form, she plays like a traditional character but relies heavily on her pocket active item to generate corrupted resources to become her demonic side. While demonic, she gains flight, a damage multiplier and the angriness tear effect, but the power buff has a cost. The Demonic Form is highly unstable, meaning that whenever Pandora clears a room while in Demonic Form, there is a 25% chance she will receive a half broken heart. Getting two half broken hearts grants a normal broken heart.Pandora reverts back to her normal/human form automatically when she moves to the next floor, or if she finds, collects and uses a 'Happiness Fragment'.",
+      "hints": "The best way to play as Pandora is to try to get corrupted only when you are ready to battle against the boss of the floor. Another good method is to clear the room to the boss room as her human form, and then be corrupted.",
+      "unlock": "Defeat the miniboss 'Corruption' without taking damage.",
+      "id": "4"
+    },
+    {
+      "name": "Tainted Pandora.",
+      "nickname": "Corruption itself.",
+      "description": "Corruption is good. Your humanity is slowly healing you.",
+      "starting_stats": "3 soul hearts (soul heart only character), 3 broken hearts, 3.50 damage, 1.50X damage multiplier, 2.95 tears, 1.1 shot speed, 7 range, 1.20 speed and -1 luck (when on human form, have the same stats, except: 0.80X damage multiplier, -0.10 tears, -0.1 shot speed, -1 range, -0.20 speed and +2 luck).",
+      "starting_stuff": "The 'Shattered Soul' item on the pocket-active item slot and 1 corrupted penny (spawned close to the player when starting a run).",
+      "mechanic": "Instead of broken hearts being a punishment that you want to avoid, broken hearts are Tainted Pandora's main source of power, and she must actively break her own health to stay on her demonic side. Tainted Pandora starts in her demonic form due to the 3 broken hearts that she has. She also shoots angriness tears, and gains a stackable +0.10 damage and +0.05 tears multiplier for every full broken heart that she currently has. But beware, because the human soul is fighting the corruption back, making so that every time Tainted Pandora clears 3 rooms, one of her Broken Hearts is 'healed' (removed). If Tainted Pandora's loses all of hers broken hearts, the human form takes over. While in her human form, her damage is halved, and she shoots sadness tears instead of angriness tears. Worse, in this state, she is permanently afflicted with a irreversible 'Curse of Fragility', as well as granting her an cursed broken heart (cursed broken hearts don't grant any stats).",
+      "hints": "The best way to survive and deal damage as Tainted Pandora, she must constantly use her pocket active item to sacrifice her own health to give herself broken hearts, riding a dangerous line between maximum damage and instant death (since 12 broken hearts still kills you).",
+      "unlock": "Use the 'Red Key' item (or similars) in the 'Home' floor to unlock the secret closet while playing as Pandora.",
+      "id": "5"
+    },
+    {
+      "name": "Tarnished Pandora.",
+      "nickname": "The corrupted equilibrium.",
+      "description": "Broken destiny. Switching between forms.",
+      "starting_stats": "1 red heart container, 2 soul hearts, 2 broken hearts, 3 damage, 1.70X damage multiplier, 2.50 tears, 0.99 shoot speed, 5.5 range, 1.10 speed and 0 luck (while on her human form, have the same stats, except: 1X damage multiplier, +0.23 tears, +0.02 shot speed, +1 range, +0.10 speed and +2 luck).",
+      "starting_stuff": "The 'Repaired Soul' item on the pocket-active item slot, the 'Leeching Halo' trinket and 1 corrupted penny (spawned close to the player when starting a run).",
+      "mechanic": "Tarnished Pandora perfectly blends normal Pandora’s 'transformation via corruption' with Tainted Pandora’s 'broken hearts as power' mechanic, but also makes she must constantly cycle between both forms to survive, using broken hearts as an economic resource. Tarnished Pandora naturally gravitates towards her demonic form, making so taking damage (from non-self sacrifice forms) or picking up any corrupted pick-ups grants her broken hearts. Just like Tainted Pandora, she gains a damage and tear multiplier based on how many broken hearts she has, and shoots angriness tears. If she reaches 12 broken hearts, she doesn't die. Instead, she suffers a 'Demonic Shatter', makinng her health to drops to half a black heart, loses all her heart containers, stat multipliers and is permanently afflicted with the 'Curse of Fragility' (double damage in unexplored rooms) for the rest of the floor and is granted a cursed broken heart. To avoid shattering, she must use her pocket-active item 'Repaired Soul' to cure her broken hearts. Doing so instantly reverts her to the human form if you are in the demonic form. When she reverts to the human form, all the broken hearts are converted into permanent, flat stat upgrades. Her tears change when she is in her human form, making the tears change from angriness to happiness tears. While in her human form, she loses her massive demonic multipliers and becomes a fragile, low-damage character relying on her accumulated flat stats and charmed enemies to survive until she corrupts herself again. The 'Repaired Soul' has some different effects that are exclusive to Tarnished Pandora: On use, removes all current broken hearts, and for each broken heart removed, Tarnished Pandora gains a permanent small stat up, being either a +0.05 damage, +0.02 tears, +0.03 speed or +0.25 luck) and transforms her into her human form. Does not remove cursed broken hearts.",
+      "hints": "The best way to play as Tarnished Pandora is to manage your broken hearts carefully, utilizing the 'Repaired Soul' item to cycle between forms and maintain your survivability, while at the same time having some broken hearts to get better stats multipliers.",
+      "unlock": "While playing as Tainted Pandora, stay in the starting room and over-use your pocket-active item until it turns into an ‘Corrupted Soul’. Pick-up the new item and go into the shop on the first floor and battle against ‘Corruption’ (that will be forced due to the fact the player used the ‘Corrupted Soul’ item). After the miniboss is defeated, collect the ‘Corrupted Essence’ and use it in the starting room of the ‘Sheol’ floor to open a passage to an abandoned version of the “Lucas’ Room” floor, named ‘Subliminal Mind’, where all the items you collected will disappear from your inventory. You need to fight against the boss ‘Lucas’ to unlock Tarnished Pandora. After you kill Lucas, you will unlock Tarnished Pandora. If you didn’t unlock Tainted Lucas, you will unlock Tainted Lucas instead, but if you already unlocked Tainted Lucas, you will unlock Tarnished Pandora.",
+      "id": "6"
+    }
+  ],
+
+"Effects": [
+  {
+    "name": "Happiness",
+    "function": "If an enemy is affected by the 'Happiness' effect, it will become completely friendly towards the players and another enemies. Happy enemies will stop dealing contact damage, stop shooting tears and will not damage any other enemies. Happy enemies will not count as an enemy, so if all enemies in a room are affected by the happiness effect, the room will be conted as cleared, and if theplayer leaves the room while an happy enemy was on the previous room, the enemy will turn into a forever charmered version of itself, helping the player until it dies. Happy enemies can will be killed by the player.",
+    "id": "1"
+  },
+  {
+    "name": "Sadness",
+    "function": "If an enemy is affected by the 'Sadness' effect, it will start crying, releasing a creep on the ground that deals damage to enemies, but not to the player. Sad enemies will also have a 5% chance of dropping a 'Happiness Fragment' when killed, but if the 'Happiness Fragment' is not collected in 2.5 seconds, it will disseapear. Sad enemies will also need to take double the usual damage, but their speed  and projectile speed will be cutted in half.",
+    "id": "2"
+  },
+  {
+    "name": "Angriness",
+    "function": "If an enemy is affected by the 'Angriness' effect, it will become completely hostile towards the player and will attack the player with double damage and double speed, but if an angry enemy touhes another enemy (or the other enemy somehow hits the angry enemy) the angry enemy will stop to hunt the player and will start to hunt the enemy that attacked him. Angry enemies will also take 1.75X more damage than usual, making them a bit easier to kill.",
+    "id": "3"
+  }
+]
+}

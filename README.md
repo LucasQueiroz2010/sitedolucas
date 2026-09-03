@@ -15,6 +15,7 @@ SPE: 'Site procurador de endereços.'
 TBOI: 'The Binding of Isaac'.
 TBOU: 'The Binding of Unlocks'.
 TSOT: 'The Search of Things, o nome do sistema de pesquisa de itens, pickups, personagens, etc.'
+AG: LOM!: 'Autism Galore: Lucas Outstanding Mod! é o nome do mod de TBOI que eu vou desenvolver.'
 
  Atualizações:
 
@@ -527,6 +528,7 @@ OBS: Essa atualização está feita pela metade devido a problemas no meu dispos
 1) O nome do update anterior estava errado, então essa atualização foi feita para corrigir esse erro.
 
 2.0_beta15: Site do Lucas - BETA 15: TBOU 13 + Atualização GAMER 16 + ND 11
+
 1) Foi adicionado/terminado a inplementação da descrição dos personagens no TSOT.
 2) Foi adicionado algumas imagens em relação ao PTWE.
 3) Foi adicionado um novo arquivo README.
@@ -534,6 +536,7 @@ OBS: Essa atualização está feita pela metade devido a problemas no meu dispos
 ND: O TBOU ainda está em estado de beta, então espere mudanças drásticas no futuro, além disso, eu vou focar mais no PTWE por conta do projeto estar meio abandonado e cheio de bugs.
 
 2.0_beta16: Site do Lucas - BETA 16: TBOU 14
+
 1) Foi mudado o layout dos botões da página inicial.
 2) Foi adicionado o modo de suporte mobile para o site (ainda é um WIP).
 3) Foi adicionado uma chance de 25% da tela de desbloqueio do Tainted Jacob ser 'diferente'.
@@ -541,24 +544,47 @@ ND: O TBOU ainda está em estado de beta, então espere mudanças drásticas no 
 5) Foi adicionado a telal de 'Shop Donation Machine'.
 
 2.0_beta16.1: Site do Lucas - BETA 16.1: UQV 24 + PTWE 17
+
 1) Foi removido o sistema de login de todos os sites, menos o do PTWE.
 2) O PTWE tem seu próprio sistema de login separado do site por si próprio.
 3) Alguns bugs pequenos do PTWE foram corrigidos.
 4) Foi implementado uma nova forma de se referir aos updates do PTWE.
 5) Foi removido o tutorial do PTWE.
 
-2.0_beta16.2: Site do Lucas - BETA 16.2: TBOU 14 + ND 12
+2.0_beta16.2: Site do Lucas - BETA 16.2: TBOU 15 + ND 12
+
 1) Foi adicionado uma parte da codificação de um filtro no TSOT, chamado 'Lucas Extraordinary Mod!'.
 2) Foi corrigido um bug que acontecia na tela inicial e que impedia de clicar nos botões.
-3) O sistema de login foi completamente removido com exseção do PTWE (até mesmo códigos antigos).
-4) Foi removido alguma imagens em relaçao ao tutorisl do PTWE.
+3) O sistema de login foi completamente removido com exceção do PTWE (até mesmo códigos antigos).
+4) Foi removido alguma imagens em relação ao tutorial do PTWE.
 ND: Eu vou desenvolver um mod de The Binding of Isaac chamado 'Lucas Extraordinary Mod!', então o meu site vai ser tipo a 'wiki' do meu mod, explicando como tudo vai funcionar.
 
 ???
+
 1) Foi corrigido um bug de texto da página index do TBOU.
 2) O código em relação.
 3) ERROR 404: update not found.
 
-# Legenda do Lucas
+2.0_beta17: Site do Lucas - BETA 17: TBOU? 16 + ND 13
+
+1) Foi apagado 100% do site do TBOU.
+ND: Eu vou refazer completamente o site do TBOU, transformando ele em uma wiki para um mod que eu planejo criar para o TBOI.
+
+2.0: Site do Lucas V2.0: TBOU 17 + UQV 25 + ND 14
+
+1) Foi adicionado a primeira codificação da wiki do 'AG: LOM!'.
+2) Foi adicionado uma nova palavra ao dicionário.
+3) Foi (finalmente) adicionado imagens entre as seções ed parallax no 'Site do Lucas'.
+4) Foi apagado o Cool-o-Meter e tudo relaciodano a ele.
+5) Foi removido o arquivo SCSS.
+6) Foi removido algums código relacionados ao sistema de login.
+7) Foi removido um site relacionado ao comentários e estruturação padrão.
+8) Foi reformulado o antigo TBOU, agora ele é o AG: LOM! (significado na legenda).
+9) Foi adicionado informações, sistema de pesquisa de itens, trinkets e pick-ups, novas cores, fontes, etc.
+pobs: muitas coisas, como imagens, itens, trinkets e etc estão em estado de teste, então esperem por mudanças no futuro.
+ND: Finalmente a versão 2.0 do site foi mandada ao ar! Eu fico feliz pelo meu desenvolvimento com tudo, incluindo tentativas fracassadas de consertar o PTWE, re-estruturação do TBOU para o meu mod, etc.
+
+## Legenda do Lucas
+
 Informações:
-UQV: 25. / ND: 12. / Atualização GAMER/PTWE: 17. / UD: 19. / URM: 17. / TBOU: 15
+UQV: 26. / ND: 14. / Atualização GAMER/PTWE: 17. / UD: 19. / URM: 17. / TBOU: 17

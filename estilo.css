@@ -291,19 +291,15 @@ input.submit {
 }
 
 .caixa1 {
-  background-image: url(imagens/imagem_temporaria.png);
+  background-image: url(imagens/TBOI.png);
 }
 
 .caixa2 {
-  background-image: url(imagens/imagem_temporaria.png);
+  background-image: url(imagens/Pizza_Tower.png);
 }
 
 .caixa3 {
-  background-image: url(imagens/imagem_temporaria.png);
-}
-
-.caixa4 {
-  background-image: url(imagens/imagem_temporaria.png);
+  background-image: url(imagens/TF2.png);
 }
 
 .conteudo {
@@ -750,15 +746,6 @@ footer {
   font-family: contatos;
 }
 
-.style_COM {
-  background-image: url(imagens/cool_background.png);
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-color: #333;
-  margin-left: 20px;
-  margin-right: 20px;
-  font-family: Lucas;
-}
 
 .style_Lucas {
   font-family: Lucas;
@@ -879,4 +866,4 @@ button:hover {
 .titulo_index {
   border: 5px solid gray;
   border-radius: 5px;
-}/*# sourceMappingURL=estilo.css.map */
+}
