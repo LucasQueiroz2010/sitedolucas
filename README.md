@@ -600,6 +600,13 @@ ND: Finalmente a versão 2.0 do site foi mandada ao ar! Eu fico feliz pelo meu d
 
 1) Um erro no contador de versão do site foi corrigido, onde foi adicionado o 'V' em 'V2.1.1'.
 
+2.1.2) Site do Lucas V2.1.2: UD 21 + UQV 28
+
+1) Foi alterado a aba de Objectives no site 'about.html' para que os nomes que tem links possam estar dentro das linhas de texto corretamente.
+2) O código do site foi organizado.
+3) Vários arquivos desnecessário foram exclúidos.
+4) A pasta de testes 'TBOU_OLD' for removida.
+
 ## Legenda
 
-UQV: 27. / ND: 14. / Atualização GAMER/PTWE: 17. / UD: 20. / URM: 17. / TBOU/WIKI: 18
+UQV: 28. / ND: 14. / Atualização GAMER/PTWE: 17. / UD: 21. / URM: 17. / TBOU/WIKI: 18

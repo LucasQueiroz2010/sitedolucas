@@ -50,7 +50,7 @@ function mudarestrela3(elemento) {
         elemento.style.backgroundImage = "url('imagens/Isaac.gif')";
         imagemOriginal3 = false;
     } else {
-        window.location.href = "TBOI_MOD_WIKI/index.html";
+        window.location.href = "TBOI_WIKI/index.html";
     }
 }
 
