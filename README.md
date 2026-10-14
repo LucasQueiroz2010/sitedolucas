@@ -584,7 +584,18 @@ ND: Eu vou refazer completamente o site do TBOU, transformando ele em uma wiki p
 pobs: muitas coisas, como imagens, itens, trinkets e etc estão em estado de teste, então esperem por mudanças no futuro.
 ND: Finalmente a versão 2.0 do site foi mandada ao ar! Eu fico feliz pelo meu desenvolvimento com tudo, incluindo tentativas fracassadas de consertar o PTWE, re-estruturação do TBOU para o meu mod, etc.
 
-## Legenda do Lucas
+2.1: Site do Lucas V2.0.1: WIKI 18 + UQV 27
 
-Informações:
-UQV: 26. / ND: 14. / Atualização GAMER/PTWE: 17. / UD: 19. / URM: 17. / TBOU: 17
+1) Foi adicionda uma nova forma de se referenciar a wiki do 'AG: LOM!' (olhe a legenda).
+2) Foi adicionado 2 novos códigos no 'sytle.css'.
+3) Algumas informações erradas foram mudadas no 'info.json'.
+4) Foi adicionado 1 novo pick-up na área de pick-ups do 'info.json'.
+5) Foi corrigido alguns erros de gramática.
+6) Foi adicionado novas mensagens da tela 'about.html'.
+7) Foi adicionado novas imagens de placeholder para os itens na tela de pesquisa.
+8) Alguns erros no código foram alterados.
+9) Foi adicionado progresso na barra de progresso do site da wiki.
+
+## Legenda
+
+UQV: 27. / ND: 14. / Atualização GAMER/PTWE: 17. / UD: 19. / URM: 17. / TBOU/WIKI: 18

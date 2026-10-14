@@ -10,23 +10,22 @@
     <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="no_select">
     <button id="music-toggle-btn" class="music-toggle-btn" aria-label="Toggle Music">MUSIC ON</button>
     <button id="sfx-toggle-btn" class="music-toggle-btn" aria-label="Toggle Sound Effects">SFX ON</button>
-    <button id="switch-mode-btn" class="switch-mode-btn" type="button" aria-label="Switch Device Mode">Switch Mode</button>
-    <button class="about-creator-btn" aria-label="About the Creator" href="about.html">About the creator!</button>
+    <a class="about-creator-btn" aria-label="About the Creator" href="about.html">About the Creator</a>
 
     <div class="container">
         <h1 id="main-title">Autism Galore: Lucas Outstanding Mod</h1>
-        <h2 id="description">Official Wiki of the "Autism Galore: Lucas Outstanding Mod"</h2>
-        <h3 id="description">Everthing is a W.I.P., so expect changes!</h3>
+        <h2 class="description">Official Wiki of the "Autism Galore: Lucas Outstanding Mod"</h2>
+        <h3 class="description">Everthing is a 'W.I.P.', so expect changes!</h3>
 
         <div id="home-screen" class="screen home-screen active">
             <div class="home-actions">
                 <button class="menu-btn" data-view="unlocks-screen">Unlocks</button>
-                <button class="menu-btn" data-view="items-screen">Items/Trinkets/Pick-Ups</button>
+                <button class="menu-btn" data-view="items-screen">Item Search (and more!)</button>
                 <button class="menu-btn" data-view="miscellaneous-screen">Miscellaneous</button>
-                <button class="menu-btn" data-view="save-screen">Save and Load</button>
+                <button class="menu-btn" data-view="save-screen">Save &  Load</button>
             </div>
         </div>
 
@@ -77,8 +76,8 @@
                     <select id="item-filter-select" class="item-filter-select" aria-label="Filter items">
                         <option value="all">All</option>
                         <option value="items">Items</option>
-                        <option value="items">Passive Items</option>
-                        <option value="items">Active Items</option>
+                        <option value="passive_items">Passive Items</option>
+                        <option value="active_items">Active Items</option>
                         <option value="transformations">Transformations</option>
                         <option value="trinkets">Trinkets</option>
                         <option value="pills">Pills</option>
@@ -87,9 +86,10 @@
                         <option value="soul_stones">Soul Stones</option>
                         <option value="curses">Curses/Blessings</option>
                         <option value="characters">Characters</option>
-                        <option value="effects">Tear effects</option>
+                        <option value="effects">Status Effects</option>
                         <option value="qualities">Qualities</option>
                         <option value="pools">Item Pools</option>
+                        <option value="search_by_id">Search by ID</option>
                     </select>
                     <select id="item-subfilter-select" class="item-subfilter-select" aria-label="Sub filter" style="display:none;">
                     </select>
@@ -97,6 +97,7 @@
                     </div>
                 </div>
                 <div id="items-search-count" class="items-search-count"></div>
+                <section id="quality-counter" class="quality-counter" aria-label="Quality Counter"></section>
                 <div id="items-container" class="items-grid"></div>
             </div>
         </div>
@@ -110,6 +111,7 @@
                 <div id="miscellaneous-grid" class="unlock-grid"></div>
             </div>
         </div>
+
     </div>
     
         <div id="save-screen" class="screen">
@@ -133,7 +135,7 @@
 
     <div id="item-popup-overlay" class="item-popup-overlay" aria-hidden="true">
         <div class="item-popup" role="dialog" aria-modal="true" aria-labelledby="item-popup-title">
-            <button id="item-popup-close" class="item-popup-close" aria-label="Fechar">×</button>
+            <button id="item-popup-close" class="item-popup-close" aria-label="Fechar">&times;</button>
             <div id="item-popup-content"></div>
         </div>
     </div>

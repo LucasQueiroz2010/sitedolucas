@@ -3,42 +3,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Creator</title>
-
+    <title>Creator Page</title>
     <link rel="icon" type="image/png" href="img/favicon.png">
-    
     <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="no_select" data-page="about" data-music="sound/Creator_Music.mp3">
     <button id="music-toggle-btn" class="music-toggle-btn" aria-label="Toggle Music">MUSIC ON</button>
-    <button id="sfx-toggle-btn" class="music-toggle-btn" aria-label="Toggle Sound Effects">SFX ON</button>
-    <button id="switch-mode-btn" class="switch-mode-btn" type="button" aria-label="Switch Device Mode">Switch Mode</button>
-    <button class="about-creator-btn" href="index.html">Back to the mod page.</button>
+    <a class="about-creator-btn" href="index.html">Back to the Wiki page</a>
 
-    <div class="container">
+    <main class="container">
         <h1 id="main-title">Autism Galore: Lucas Outstanding Mod</h1>
-        <h3 class="description">Official Wiki of the "Autism Galore: Lucas Outstanding Mod"</h3>
-        <h3 class="description">Everthing is a W.I.P., so expect changes!</h3>
+        <h2 class="description">Official Wiki of the "Autism Galore: Lucas Outstanding Mod"</h2>
+        <h3 class="description">Everything is a W.I.P., so expect changes!</h3>
 
-        <div id="home-screen" class="screen home-screen active">
-            The creator of the "Autism Galore: Lucas Outstanding Mod!" is a 16 year old brazilian boy named Lucas (really?). I'm creating this mod wit the only purpose of being a teenager that is making a mod to his favorite game. The mod itself is a Work In Progress, to don't expect things to be like how them are right now. I have expectations, hopes and dreams ( not-intencional undertale refecente lol) with this mod, so be free to send any feedback about mistakes, programation, and much more. I don't have a team to help me program due to the fact that I on't have a ton of money (I work during the week from 8 A.M to 4 P.M., but money s still tight).
-            <br><br>
-            Objectives:
-            <br>
-            1) See the Not-so-Lazy Mattguy playing my mod (Lazy Mattman).
-            <br>
-            2) See Kayhos playing my mod.
-            <br>
-            3) Try to add new characters, Tainted variants and if possible, Tarnished variants.
-            <br>
-            4) Just for a day stay on the popular page on the Steam Workshop.
+        <section id="home-screen" class="screen home-screen active" aria-label="Creator information">
+            <div class="home-actions about-actions">
+                <button class="menu-btn" data-view="creator-screen">Meet the Creator</button>
+                <button class="menu-btn" data-about-popup="objectives">Objectives</button>
+                <button class="menu-btn" data-view="progression-screen">Progression Bar</button>
+                <button class="menu-btn" data-about-popup="future-stuff">Future Stuff</button>
+            </div>
+        </section>
 
-        </div>
-    
+        <section id="creator-screen" class="screen">
+            <div class="section-nav">
+                <button class="back-btn" data-view="home-screen">Back</button>
+            </div>
+            <div id="creator-content" class="character-info-panel"></div>
+        </section>
+
+        <section id="progression-screen" class="screen">
+            <div class="section-nav">
+                <button class="back-btn" data-view="home-screen">Back</button>
+            </div>
+            <div class="progression-panel">
+                <div id="progression-percent" class="progression-percent">0%</div>
+                <div class="progression-track" aria-label="Site progression">
+                    <div id="progression-fill" class="progression-fill"></div>
+                </div>
+                <section class="progression-notes-section" aria-labelledby="progression-notes-title">
+                    <h2 id="progression-notes-title">Progression Notes</h2>
+                    <div id="progression-notes" class="progression-notes"></div>
+                </section>
+            </div>
+        </section>
+
+        <template id="about-lucas-template">
+            <h3>Meet the Creator</h3>
+            <p>The creator of the "Autism Galore: Lucas Outstanding Mod!" is a 16 year old Brazilian guy named Lucas (insert comically ironic joke here). My favorite games are TBOI, Pizza Tower, Mario, Undertale/Deltarune, Baldi's Basics, etc. I have social phobia (I am highly afraid and believe that people I know judge every minor detail about me, and even if I want to, I can't go and start a conversation), but I still love talking and making new friends, even though I find it difficult.</p>
+            <div class="devnote">DEV Note:<br>I'm creating this mod with the only purpose of being a teenager making a mod for his favorite game. The mod itself is a huge Work In Progress (W.I.P.), so don't expect things to stay as they are right now, including this website. I have expectations, hopes and dreams (not-intentional Undertale reference lol) with this mod, so feel free to send feedback about mistakes, programming and much more. I am planning a feedback website or a Discord server for the future. I don't have a team to help me program because money is still tight. I'm genuinely happy to start a mod, even if I don't know a bunch about mod programming, so this is both something made for the love of the game and a tough challenge!</div>
+            <div class="warning">Warning:<br>If my code looks unorganized and/or made with AI, know that I usually focus on getting it working. I do not use AI bots during creation; AI is only used to help fix a bug and/or minor things. This mod will be MADE BY MAN! (I know it has bugs, I LIKE IT!).</div>
+            <h3>Credits</h3>
+            <ol>
+                <li>Youtuber <a class="catinsured" href="https://www.youtube.com/@catinsured">catinsured</a> and her wonderful <a class="catinsured" href="https://www.youtube.com/playlist?list=PLkIbky8_pFUpqAF9l7dh_YsEV-zpJ4q50">YouTube playlist</a> for helping me learn how to create a mod</li>
+                <li>Youtubers <a class="mattman" href="https://www.youtube.com/@lazymattman">Lazy Mattman</a> and <a class="kayhos" href="https://www.youtube.com/@KayhosYT">Kayhos</a> for reminding me that this game exists and inspiring me to create the mod</li>
+                <li>All <a class="epiphany" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3012430463">TBOI: Epiphany</a> creators and supporters for the inspiration behind the Tarnished characters concept</li>
+                <li>All <a class="UBS" href="https://steamcommunity.com/sharedfiles/filedetails/?id=2690434875&searchtext=">Unique Birthright Sprites</a> creators and supporters</li>
+                <li>Murilo for the concepts of the Conscientious Objector, Dead Ringer and A Bucket items; Rafael for Moses' Staff and Red Sea Canteen; and Arthur for Quadruple Minory</li>
+            </ol>
+        </template>
+
+        <template id="objectives-template">
+            <ul class="code-status-list">
+                <li><span class="no" aria-label="No"></span>Add Lucas, Pandora and Nox, with their unique mechanics</li>
+                <li><span class="no" aria-label="No"></span>Add Tainted variants to Lucas and Pandora and, if possible, Tarnished variants of the three characters</li>
+                <li><span class="no" aria-label="No"></span>Have approval from the <a class="epiphany" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3012430463">Epiphany</a> creators to use Tarnished characters in the mod</li>
+                <li><span class="no" aria-label="No"></span>See <a class="mattman" href="https://www.youtube.com/@lazymattman">Lazy Mattman</a> playing the mod</li>
+                <li><span class="no" aria-label="No"></span>See <a class="kayhos" href="https://www.youtube.com/@KayhosYT">Kayhos</a> playing the mod</li>
+                <li><span class="no" aria-label="No"></span>Appear on the Steam Workshop popular page at least once</li>
+                <li><span class="no" aria-label="No"></span>Become a respectable TBOI modder</li>
+                <li><span class="no" aria-label="No"></span>Talk with my favorite TBOI-related YouTuber once in my life</li>
+                <li><span class="yes" aria-label="Yes"></span>Have fun creating my mod</li>
+            </ul>
+        </template>
+
+        <template id="future-stuff-template">
+            <ul class="code-status-list">
+                
+                <li><span class="no" aria-label="No"></span>Start developing the Mod.</li>
+                <li><span class="no" aria-label="No"></span>Finish the remaining character mechanics and content currently marked W.I.P.</li>
+                <li><span class="no" aria-label="No"></span>Add a place for player feedback, such as a website or Discord server</li>
+                <li><span class="no" aria-label="No"></span>Expand the wiki with new items, pick-ups, unlocks and pages as the mod grows</li>
+                <li><span class="no" aria-label="No"></span>Replace placeholder art and missing images with final assets</li>
+            </ul>
+        </template>
+    </main>
+
     <audio id="bg-music" loop>
         <source id="music-source" src="sound/Creator_Music.mp3" type="audio/mpeg">
     </audio>
+
+    <div id="item-popup-overlay" class="item-popup-overlay" aria-hidden="true">
+        <div class="item-popup" role="dialog" aria-modal="true" aria-labelledby="item-popup-title">
+            <button id="item-popup-close" class="item-popup-close" aria-label="Close">&times;</button>
+            <div id="item-popup-content"></div>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
