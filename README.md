@@ -10,11 +10,15 @@ TSOT: 'The Search of Things.' The name of the search system.
 
 Upadtes:
 
-1- TBOI:Autism Edition - V1!
+1- TBOI: Autism Edition - V1! (WIP)
 
 1) For now on, all of the TBOI: A.E. website will be something made separate from my other projects.
 2) Even though the webpage suffer a ton of changes, for now on, everthing will be ocumented here from now on.
 
+1.1 - TBOI: Autism Edition - V1.1 (RMU)
+
+1) I accidentally pressed the 'confirmation' button and send the webpage with the 'README.md' incomplete.
+
 ## Legend
 
-QoLU: 0. / DEV: 0. / UU: 0. / RMU: 0.
+QoLU: 0. / DEV: 0. / UU: 0. / RMU: 0. / WIP: 1.
